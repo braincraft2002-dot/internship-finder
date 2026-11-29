@@ -1,6 +1,706 @@
 {
- "generatedAt": "2026-11-28T13:49:24+05:30",
+ "generatedAt": "2026-11-29T13:21:33+05:30",
  "listings": [
+  {
+   "id": "arbeitnow-intern-credit-operations-automation-f-m-x-enpal",
+   "title": "Intern Credit Operations & Automation (f/m/x)",
+   "company": "Enpal",
+   "country": "Worldwide",
+   "city": "Berlin",
+   "locationText": "Berlin",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Commerce / Management",
+    "Media and Communication"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "Our goal is to have a solar system on every roof, a storage unit in every house, and an electric car in every garage. Enpal makes this possible with an integrated total solution for decentralized energy-from solar systems and battery…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/enpal/intern-credit-operations-automation-berlin-462991",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-11-29T13:21:33+05:30",
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
+  },
+  {
+   "id": "arbeitnow-customer-success-internship-f-m-d-bunch",
+   "title": "Customer Success Internship (f/m/d)",
+   "company": "bunch",
+   "country": "Worldwide",
+   "city": "Hamburg",
+   "locationText": "Hamburg",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Commerce / Management"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "bunch is building the backbone of private markets. We are enabling next-gen fund operations with one integrated system that combines secure data infrastructure, AI-powered workflows and expert fund services. If you value ownership, growth…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/bunch/customer-success-internship-hamburg-292409",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-11-29T13:21:33+05:30",
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
+  },
+  {
+   "id": "arbeitnow-founder-s-associate-internship-or-working-student-m-w-d-archive-gmbh",
+   "title": "Founder's Associate - Internship or Working Student (m/w/d)",
+   "company": "ARCHIVE GmbH",
+   "country": "Worldwide",
+   "city": "Munich",
+   "locationText": "Munich",
+   "workMode": "",
+   "field": "Commerce / Management",
+   "fields": [
+    "Commerce / Management"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "Tritt einem schnell wachsenden und sehr gut finanzierten Start-Up mit einem mission-driven founder team bei (LMU, CDTM, HSG, Ex-Venture Capital, Management Consulting und Growth Startup Erfahrung). Aufgaben Arbeite direkt mit den Gründern…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/archive-gmbh/founders-associate-internship-or-working-student-munich-8493",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-11-29T13:21:33+05:30",
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
+  },
+  {
+   "id": "arbeitnow-marketing-france-internship-nabla",
+   "title": "Marketing France - Internship",
+   "company": "Nabla",
+   "country": "Worldwide",
+   "city": "Paris office",
+   "locationText": "Paris office",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Computer Science / IT",
+    "Medicine and Health Sciences",
+    "Commerce / Management",
+    "Social Sciences and Humanities",
+    "Education",
+    "Media and Communication"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "recurring",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "The best of AI at the service of healthcare Nabla's phenomenal traction is the result of 3 years of diligent product development. Led by former Meta AI Research engineers, our team has consistently anticipated how AI can revolutionize…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/nabla/marketing-france-internship-paris-15087",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-11-29T13:21:33+05:30",
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
+  },
+  {
+   "id": "arbeitnow-founder-s-associate-engineering-product-operations-internship-bitstack",
+   "title": "Founder's Associate (Engineering, Product & Operations) - Internship",
+   "company": "Bitstack",
+   "country": "Worldwide",
+   "city": "Paris",
+   "locationText": "Paris",
+   "workMode": "",
+   "field": "Engineering",
+   "fields": [
+    "Engineering",
+    "Commerce / Management"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "recurring",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "About Bitstack It all started with an idea in 2021. Initially built to democratize Bitcoin in France, Bitstack has gone from a simple product that invests spare change in bitcoin, to a crypto-native bank bringing a better way to save…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/bitstack/founders-associate-engineering-product-operations-internship-paris-195525",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-11-29T13:21:33+05:30",
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
+  },
+  {
+   "id": "arbeitnow-product-data-analyst-midcore-puzzle-games-internship-voodoo",
+   "title": "Product Data Analyst - Midcore & Puzzle Games - Internship",
+   "company": "Voodoo",
+   "country": "Worldwide",
+   "city": "Paris",
+   "locationText": "Paris",
+   "workMode": "",
+   "field": "Mathematics and Statistics",
+   "fields": [
+    "Mathematics and Statistics",
+    "Data Science / AI",
+    "Engineering",
+    "Medicine and Health Sciences"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "recurring",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "About Voodoo Voodoo is a consumer tech company founded in Paris in 2013, with one mission: entertain the world. Today we are 1,000 people, generating $1b+ in annual revenue, profitably. Our games and apps have passed 7 billion downloads…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/voodoo/product-data-analyst-midcore-puzzle-games-internship-paris-342759",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-11-29T13:21:33+05:30",
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
+  },
+  {
+   "id": "arbeitnow-ai-engineer-intern-x-f-m-paris-doctolib",
+   "title": "AI Engineer Intern (x/f/m) - Paris",
+   "company": "Doctolib",
+   "country": "Worldwide",
+   "city": "Paris",
+   "locationText": "Paris",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Computer Science / IT",
+    "Data Science / AI",
+    "Engineering",
+    "Medicine and Health Sciences",
+    "Law"
+   ],
+   "degrees": [
+    "B.A. / B.Com / BBA"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "Join a team of passionate and committed people working to improve healthcare. At Doctolib, our tech teams build products and features that improve the daily lives of healthcare professionals and patients. We work in feature teams within an…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/doctolib/ai-engineer-intern-paris-levallois-perret-132709",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-11-28T13:49:24+05:30",
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
+  },
+  {
+   "id": "arbeitnow-legal-intern-corporate-and-m-a-6-months-qonto",
+   "title": "Legal Intern - Corporate and M&A (6 months)",
+   "company": "Qonto",
+   "country": "Worldwide",
+   "city": "Paris, France",
+   "locationText": "Paris, France",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Commerce / Management",
+    "Law"
+   ],
+   "degrees": [
+    "M.A. / M.Com / MBA",
+    "Diploma"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "[OUR MISSION AND CUSTOMERS] We are creating the freedom for SMEs to succeed by delivering Europe's leading finance workspace with banking at its core, augmented by financial tools. We are proud to be rated 4.7 on Trustpilot, based on…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/qonto/legal-intern-corporate-and-ma-6-months-paris-116466",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-11-28T13:49:24+05:30",
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
+  },
+  {
+   "id": "arbeitnow-data-engineer-intern-gravis-robotics",
+   "title": "Data Engineer Intern",
+   "company": "Gravis Robotics",
+   "country": "Worldwide",
+   "city": "Zurich",
+   "locationText": "Zurich",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Computer Science / IT",
+    "Data Science / AI",
+    "Engineering",
+    "Commerce / Management",
+    "Law"
+   ],
+   "degrees": [
+    "MCA"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "Gravis Robotics is a high-growth Series A start-up backed by SoftBank, bringing Physical AI to the construction industry, turning heavy construction machines into autonomous robots. Gravis began as an ETH Zurich spin-out, and our unique…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.ch/jobs/companies/gravis-robotics/data-engineer-intern-zurich-496199",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-11-28T13:49:24+05:30",
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
+  },
+  {
+   "id": "arbeitnow-accounts-payable-intern-swissborg",
+   "title": "Accounts Payable Intern",
+   "company": "SwissBorg",
+   "country": "Worldwide",
+   "city": "Remote - Europe Timezone",
+   "locationText": "Remote - Europe Timezone",
+   "workMode": "",
+   "field": "Commerce / Management",
+   "fields": [
+    "Commerce / Management"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "recurring",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "SwissBorg is building the future of crypto wealth management, making investing more accessible, transparent and intuitive for everyone. At the core of our platform is the Meta-Exchange (MEX). This smart routing engine connects multiple…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.ch/jobs/companies/swissborg/remote-accounts-payable-intern-268421",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-11-28T13:49:24+05:30",
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
+  },
+  {
+   "id": "arbeitnow-drone-system-validation-engineer-intern-harmattan-ai",
+   "title": "Drone System Validation Engineer Intern",
+   "company": "Harmattan Ai",
+   "country": "Worldwide",
+   "city": "Lausanne",
+   "locationText": "Lausanne",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Computer Science / IT",
+    "Engineering"
+   ],
+   "degrees": [
+    "M.Sc."
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "About Us Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems. Following the close of a $200M Series B, valuing the company at $1.4 billion, we are expanding our teams and capabilities to deliver…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/drone-system-validation-engineer-intern-lausanne-40767",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-11-28T13:49:24+05:30",
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
+  },
+  {
+   "id": "arbeitnow-terrain-following-and-collision-avoidance-intern-harmattan-ai",
+   "title": "Terrain Following and Collision Avoidance Intern",
+   "company": "Harmattan Ai",
+   "country": "Worldwide",
+   "city": "Lausanne",
+   "locationText": "Lausanne",
+   "workMode": "",
+   "field": "Forestry",
+   "fields": [
+    "Forestry",
+    "Environmental Science",
+    "Mathematics and Statistics",
+    "Engineering",
+    "Social Sciences and Humanities",
+    "Education"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "About Us Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems. Following the close of a $200M Series B, valuing the company at $1.4 billion, we are expanding our teams and capabilities to deliver…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/terrain-following-and-collision-avoidance-intern-lausanne-362561",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-11-28T13:49:24+05:30",
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
+  },
+  {
+   "id": "arbeitnow-flight-control-intern-stabilizing-unstable-aircraft-harmattan-ai",
+   "title": "Flight Control Intern - Stabilizing Unstable Aircraft",
+   "company": "Harmattan Ai",
+   "country": "Worldwide",
+   "city": "Lausanne",
+   "locationText": "Lausanne",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Engineering"
+   ],
+   "degrees": [
+    "M.Sc."
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "About Us Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems. Following the close of a $200M Series B, valuing the company at $1.4 billion, we are expanding our teams and capabilities to deliver…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-control-intern-stabilizing-unstable-aircraft-lausanne-448305",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-11-28T13:49:24+05:30",
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
+  },
+  {
+   "id": "arbeitnow-gnc-engineer-intern-robust-rl-harmattan-ai",
+   "title": "GNC Engineer Intern - Robust RL",
+   "company": "Harmattan Ai",
+   "country": "Worldwide",
+   "city": "Lausanne",
+   "locationText": "Lausanne",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Computer Science / IT",
+    "Engineering",
+    "Social Sciences and Humanities",
+    "Education"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "About Us Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems. Following the close of a $200M Series B, valuing the company at $1.4 billion, we are expanding our teams and capabilities to deliver…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/gnc-engineer-intern-robust-rl-lausanne-300382",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-11-28T13:49:24+05:30",
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
+  },
+  {
+   "id": "arbeitnow-inertial-navigation-engineer-intern-harmattan-ai",
+   "title": "Inertial Navigation Engineer Intern",
+   "company": "Harmattan Ai",
+   "country": "Worldwide",
+   "city": "Lausanne",
+   "locationText": "Lausanne",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Mathematics and Statistics",
+    "Data Science / AI",
+    "Engineering",
+    "Social Sciences and Humanities",
+    "Education"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "About Us Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems. Following the close of a $200M Series B, valuing the company at $1.4 billion, we are expanding our teams and capabilities to deliver…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/inertial-navigation-engineer-intern-lausanne-78677",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-11-28T13:49:24+05:30",
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
+  },
+  {
+   "id": "arbeitnow-internship-3d-graphics-for-robotics-fiducial",
+   "title": "Internship - 3D Graphics for Robotics",
+   "company": "Fiducial",
+   "country": "Worldwide",
+   "city": "Delft",
+   "locationText": "Delft",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Computer Science / IT",
+    "Engineering"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "recurring",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "Opening WE CANNOT PROVIDE VISA SPONSORSHIP Details Preferred starting date: ASAP Weekly availability: full-time (5 days/week) Period: 6 months About the company Fiducial is a young but fast-growing deep-tech start-up with big ambitions at…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.nl/jobs/companies/fiducial/internship-3d-graphics-for-robotics-delft-449264",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-11-28T13:49:24+05:30",
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
+  },
+  {
+   "id": "arbeitnow-internship-3d-vision-for-robotics-fiducial",
+   "title": "Internship - 3D Vision for Robotics",
+   "company": "Fiducial",
+   "country": "Worldwide",
+   "city": "Delft",
+   "locationText": "Delft",
+   "workMode": "",
+   "field": "Computer Science / IT",
+   "fields": [
+    "Computer Science / IT",
+    "Engineering"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "recurring",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "Opening WE CANNOT PROVIDE VISA SPONSORSHIP Details Preferred starting date: ASAP Weekly availability: full-time (5 days/week) Period: 6 months About the company Fiducial is a young but fast-growing deep-tech start-up with big ambitions at…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.nl/jobs/companies/fiducial/internship-3d-vision-for-robotics-delft-426625",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-11-28T13:49:24+05:30",
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
+  },
+  {
+   "id": "arbeitnow-data-bi-intern-creative-clicks-b-v",
+   "title": "Data & BI Intern",
+   "company": "Creative Clicks B.V.",
+   "country": "Worldwide",
+   "city": "Amsterdam, Noord-Holland, Netherlands",
+   "locationText": "Amsterdam, Noord-Holland, Netherlands",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Mathematics and Statistics",
+    "Computer Science / IT",
+    "Engineering",
+    "Commerce / Management"
+   ],
+   "degrees": [
+    "B.Sc."
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "Data & BI Intern Location: Amsterdam (Hybrid) Work model: Internship Team: MOVION Data Team About Movion Movion helps digital brands reach and grow audiences through mobile networks around the world. We bring together performance…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.nl/jobs/companies/creative-clicks-bv/data-bi-intern-amsterdam-269559",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-11-28T13:49:24+05:30",
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
+  },
+  {
+   "id": "arbeitnow-marketing-ai-intern-thermeleon-b-v",
+   "title": "Marketing & AI Intern",
+   "company": "Thermeleon B.V.",
+   "country": "Worldwide",
+   "city": "Rotterdam",
+   "locationText": "Rotterdam",
+   "workMode": "",
+   "field": "Agriculture",
+   "fields": [
+    "Agriculture",
+    "Environmental Science",
+    "Data Science / AI",
+    "Commerce / Management",
+    "Media and Communication"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "Marketing & AI Intern Thermeleon | Internship | The Netherlands About Thermeleon Thermeleon is a technology-driven company working at the intersection of energy, technology and sustainable horticulture. We develop innovative solutions that…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.nl/jobs/companies/thermeleon-bv/marketing-ai-intern-rotterdam-244860",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-11-28T13:49:24+05:30",
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
+  },
   {
    "id": "arbeitnow-forward-deployed-engineer-intern-lyceum",
    "title": "Forward Deployed Engineer (Intern)",
@@ -69,489 +769,6 @@
    "durationText": "",
    "sourceName": "arbeitnow.com",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/liqid-lig/product-builder-intern-growth-jan-mar-2027-berlin-401980",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-11-28T13:49:24+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
-  },
-  {
-   "id": "arbeitnow-ai-engineer-intern-x-f-m-paris-doctolib",
-   "title": "AI Engineer Intern (x/f/m) - Paris",
-   "company": "Doctolib",
-   "country": "Worldwide",
-   "city": "Paris",
-   "locationText": "Paris",
-   "workMode": "",
-   "field": "Environmental Science",
-   "fields": [
-    "Environmental Science",
-    "Computer Science / IT",
-    "Data Science / AI",
-    "Engineering",
-    "Medicine and Health Sciences",
-    "Law"
-   ],
-   "degrees": [
-    "B.A. / B.Com / BBA"
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": null,
-   "deadlineType": "rolling",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "Join a team of passionate and committed people working to improve healthcare. At Doctolib, our tech teams build products and features that improve the daily lives of healthcare professionals and patients. We work in feature teams within an…",
-   "durationText": "",
-   "sourceName": "arbeitnow.com",
-   "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/doctolib/ai-engineer-intern-paris-levallois-perret-132709",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-11-28T13:49:24+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
-  },
-  {
-   "id": "arbeitnow-legal-intern-corporate-and-m-a-6-months-qonto",
-   "title": "Legal Intern - Corporate and M&A (6 months)",
-   "company": "Qonto",
-   "country": "Worldwide",
-   "city": "Paris, France",
-   "locationText": "Paris, France",
-   "workMode": "",
-   "field": "Environmental Science",
-   "fields": [
-    "Environmental Science",
-    "Commerce / Management",
-    "Law"
-   ],
-   "degrees": [
-    "M.A. / M.Com / MBA",
-    "Diploma"
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": null,
-   "deadlineType": "rolling",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "[OUR MISSION AND CUSTOMERS] We are creating the freedom for SMEs to succeed by delivering Europe's leading finance workspace with banking at its core, augmented by financial tools. We are proud to be rated 4.7 on Trustpilot, based on…",
-   "durationText": "",
-   "sourceName": "arbeitnow.com",
-   "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/qonto/legal-intern-corporate-and-ma-6-months-paris-116466",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-11-28T13:49:24+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
-  },
-  {
-   "id": "arbeitnow-data-engineer-intern-gravis-robotics",
-   "title": "Data Engineer Intern",
-   "company": "Gravis Robotics",
-   "country": "Worldwide",
-   "city": "Zurich",
-   "locationText": "Zurich",
-   "workMode": "",
-   "field": "Environmental Science",
-   "fields": [
-    "Environmental Science",
-    "Computer Science / IT",
-    "Data Science / AI",
-    "Engineering",
-    "Commerce / Management",
-    "Law"
-   ],
-   "degrees": [
-    "MCA"
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": null,
-   "deadlineType": "rolling",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "Gravis Robotics is a high-growth Series A start-up backed by SoftBank, bringing Physical AI to the construction industry, turning heavy construction machines into autonomous robots. Gravis began as an ETH Zurich spin-out, and our unique…",
-   "durationText": "",
-   "sourceName": "arbeitnow.com",
-   "sourceUrl": "https://www.arbeitnow.ch/jobs/companies/gravis-robotics/data-engineer-intern-zurich-496199",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-11-28T13:49:24+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
-  },
-  {
-   "id": "arbeitnow-accounts-payable-intern-swissborg",
-   "title": "Accounts Payable Intern",
-   "company": "SwissBorg",
-   "country": "Worldwide",
-   "city": "Remote - Europe Timezone",
-   "locationText": "Remote - Europe Timezone",
-   "workMode": "",
-   "field": "Commerce / Management",
-   "fields": [
-    "Commerce / Management"
-   ],
-   "degrees": [
-    "All"
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": null,
-   "deadlineType": "recurring",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "SwissBorg is building the future of crypto wealth management, making investing more accessible, transparent and intuitive for everyone. At the core of our platform is the Meta-Exchange (MEX). This smart routing engine connects multiple…",
-   "durationText": "",
-   "sourceName": "arbeitnow.com",
-   "sourceUrl": "https://www.arbeitnow.ch/jobs/companies/swissborg/remote-accounts-payable-intern-268421",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-11-28T13:49:24+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
-  },
-  {
-   "id": "arbeitnow-drone-system-validation-engineer-intern-harmattan-ai",
-   "title": "Drone System Validation Engineer Intern",
-   "company": "Harmattan Ai",
-   "country": "Worldwide",
-   "city": "Lausanne",
-   "locationText": "Lausanne",
-   "workMode": "",
-   "field": "Environmental Science",
-   "fields": [
-    "Environmental Science",
-    "Computer Science / IT",
-    "Engineering"
-   ],
-   "degrees": [
-    "M.Sc."
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": null,
-   "deadlineType": "rolling",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "About Us Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems. Following the close of a $200M Series B, valuing the company at $1.4 billion, we are expanding our teams and capabilities to deliver…",
-   "durationText": "",
-   "sourceName": "arbeitnow.com",
-   "sourceUrl": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/drone-system-validation-engineer-intern-lausanne-40767",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-11-28T13:49:24+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
-  },
-  {
-   "id": "arbeitnow-terrain-following-and-collision-avoidance-intern-harmattan-ai",
-   "title": "Terrain Following and Collision Avoidance Intern",
-   "company": "Harmattan Ai",
-   "country": "Worldwide",
-   "city": "Lausanne",
-   "locationText": "Lausanne",
-   "workMode": "",
-   "field": "Forestry",
-   "fields": [
-    "Forestry",
-    "Environmental Science",
-    "Mathematics and Statistics",
-    "Engineering",
-    "Social Sciences and Humanities",
-    "Education"
-   ],
-   "degrees": [
-    "All"
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": null,
-   "deadlineType": "rolling",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "About Us Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems. Following the close of a $200M Series B, valuing the company at $1.4 billion, we are expanding our teams and capabilities to deliver…",
-   "durationText": "",
-   "sourceName": "arbeitnow.com",
-   "sourceUrl": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/terrain-following-and-collision-avoidance-intern-lausanne-362561",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-11-28T13:49:24+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
-  },
-  {
-   "id": "arbeitnow-flight-control-intern-stabilizing-unstable-aircraft-harmattan-ai",
-   "title": "Flight Control Intern - Stabilizing Unstable Aircraft",
-   "company": "Harmattan Ai",
-   "country": "Worldwide",
-   "city": "Lausanne",
-   "locationText": "Lausanne",
-   "workMode": "",
-   "field": "Environmental Science",
-   "fields": [
-    "Environmental Science",
-    "Engineering"
-   ],
-   "degrees": [
-    "M.Sc."
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": null,
-   "deadlineType": "rolling",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "About Us Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems. Following the close of a $200M Series B, valuing the company at $1.4 billion, we are expanding our teams and capabilities to deliver…",
-   "durationText": "",
-   "sourceName": "arbeitnow.com",
-   "sourceUrl": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/flight-control-intern-stabilizing-unstable-aircraft-lausanne-448305",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-11-28T13:49:24+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
-  },
-  {
-   "id": "arbeitnow-gnc-engineer-intern-robust-rl-harmattan-ai",
-   "title": "GNC Engineer Intern - Robust RL",
-   "company": "Harmattan Ai",
-   "country": "Worldwide",
-   "city": "Lausanne",
-   "locationText": "Lausanne",
-   "workMode": "",
-   "field": "Environmental Science",
-   "fields": [
-    "Environmental Science",
-    "Computer Science / IT",
-    "Engineering",
-    "Social Sciences and Humanities",
-    "Education"
-   ],
-   "degrees": [
-    "All"
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": null,
-   "deadlineType": "rolling",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "About Us Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems. Following the close of a $200M Series B, valuing the company at $1.4 billion, we are expanding our teams and capabilities to deliver…",
-   "durationText": "",
-   "sourceName": "arbeitnow.com",
-   "sourceUrl": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/gnc-engineer-intern-robust-rl-lausanne-300382",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-11-28T13:49:24+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
-  },
-  {
-   "id": "arbeitnow-inertial-navigation-engineer-intern-harmattan-ai",
-   "title": "Inertial Navigation Engineer Intern",
-   "company": "Harmattan Ai",
-   "country": "Worldwide",
-   "city": "Lausanne",
-   "locationText": "Lausanne",
-   "workMode": "",
-   "field": "Environmental Science",
-   "fields": [
-    "Environmental Science",
-    "Mathematics and Statistics",
-    "Data Science / AI",
-    "Engineering",
-    "Social Sciences and Humanities",
-    "Education"
-   ],
-   "degrees": [
-    "All"
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": null,
-   "deadlineType": "rolling",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "About Us Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems. Following the close of a $200M Series B, valuing the company at $1.4 billion, we are expanding our teams and capabilities to deliver…",
-   "durationText": "",
-   "sourceName": "arbeitnow.com",
-   "sourceUrl": "https://www.arbeitnow.ch/jobs/companies/harmattan-ai/inertial-navigation-engineer-intern-lausanne-78677",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-11-28T13:49:24+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
-  },
-  {
-   "id": "arbeitnow-internship-3d-graphics-for-robotics-fiducial",
-   "title": "Internship - 3D Graphics for Robotics",
-   "company": "Fiducial",
-   "country": "Worldwide",
-   "city": "Delft",
-   "locationText": "Delft",
-   "workMode": "",
-   "field": "Environmental Science",
-   "fields": [
-    "Environmental Science",
-    "Computer Science / IT",
-    "Engineering"
-   ],
-   "degrees": [
-    "All"
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": null,
-   "deadlineType": "recurring",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "Opening WE CANNOT PROVIDE VISA SPONSORSHIP Details Preferred starting date: ASAP Weekly availability: full-time (5 days/week) Period: 6 months About the company Fiducial is a young but fast-growing deep-tech start-up with big ambitions at…",
-   "durationText": "",
-   "sourceName": "arbeitnow.com",
-   "sourceUrl": "https://www.arbeitnow.nl/jobs/companies/fiducial/internship-3d-graphics-for-robotics-delft-449264",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-11-28T13:49:24+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
-  },
-  {
-   "id": "arbeitnow-internship-3d-vision-for-robotics-fiducial",
-   "title": "Internship - 3D Vision for Robotics",
-   "company": "Fiducial",
-   "country": "Worldwide",
-   "city": "Delft",
-   "locationText": "Delft",
-   "workMode": "",
-   "field": "Computer Science / IT",
-   "fields": [
-    "Computer Science / IT",
-    "Engineering"
-   ],
-   "degrees": [
-    "All"
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": null,
-   "deadlineType": "recurring",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "Opening WE CANNOT PROVIDE VISA SPONSORSHIP Details Preferred starting date: ASAP Weekly availability: full-time (5 days/week) Period: 6 months About the company Fiducial is a young but fast-growing deep-tech start-up with big ambitions at…",
-   "durationText": "",
-   "sourceName": "arbeitnow.com",
-   "sourceUrl": "https://www.arbeitnow.nl/jobs/companies/fiducial/internship-3d-vision-for-robotics-delft-426625",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-11-28T13:49:24+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
-  },
-  {
-   "id": "arbeitnow-data-bi-intern-creative-clicks-b-v",
-   "title": "Data & BI Intern",
-   "company": "Creative Clicks B.V.",
-   "country": "Worldwide",
-   "city": "Amsterdam, Noord-Holland, Netherlands",
-   "locationText": "Amsterdam, Noord-Holland, Netherlands",
-   "workMode": "",
-   "field": "Environmental Science",
-   "fields": [
-    "Environmental Science",
-    "Mathematics and Statistics",
-    "Computer Science / IT",
-    "Engineering",
-    "Commerce / Management"
-   ],
-   "degrees": [
-    "B.Sc."
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": null,
-   "deadlineType": "rolling",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "Data & BI Intern Location: Amsterdam (Hybrid) Work model: Internship Team: MOVION Data Team About Movion Movion helps digital brands reach and grow audiences through mobile networks around the world. We bring together performance…",
-   "durationText": "",
-   "sourceName": "arbeitnow.com",
-   "sourceUrl": "https://www.arbeitnow.nl/jobs/companies/creative-clicks-bv/data-bi-intern-amsterdam-269559",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-11-28T13:49:24+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
-  },
-  {
-   "id": "arbeitnow-marketing-ai-intern-thermeleon-b-v",
-   "title": "Marketing & AI Intern",
-   "company": "Thermeleon B.V.",
-   "country": "Worldwide",
-   "city": "Rotterdam",
-   "locationText": "Rotterdam",
-   "workMode": "",
-   "field": "Agriculture",
-   "fields": [
-    "Agriculture",
-    "Environmental Science",
-    "Data Science / AI",
-    "Commerce / Management",
-    "Media and Communication"
-   ],
-   "degrees": [
-    "All"
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": null,
-   "deadlineType": "rolling",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "Marketing & AI Intern Thermeleon | Internship | The Netherlands About Thermeleon Thermeleon is a technology-driven company working at the intersection of energy, technology and sustainable horticulture. We develop innovative solutions that…",
-   "durationText": "",
-   "sourceName": "arbeitnow.com",
-   "sourceUrl": "https://www.arbeitnow.nl/jobs/companies/thermeleon-bv/marketing-ai-intern-rotterdam-244860",
    "sourceType": "aggregator",
    "status": "active",
    "firstSeenAt": "2026-11-28T13:49:24+05:30",
@@ -843,6 +1060,111 @@
    "firstSeenAt": "2026-11-27T14:28:19+05:30",
    "lastSeenAt": "2026-11-27",
    "lastVerified": "2026-11-27"
+  },
+  {
+   "id": "biotecnika-biotecnika-times-27-11-2026-2-09-lakh-month-icmr-scientist-jobs-nation",
+   "title": "BioTecNika Times 27.11.2026: ₹2.09 Lakh/Month ICMR Scientist Jobs, National Zoo Internship, Freshers Jobs at Reliance Life Sciences, Eugia Pharma, Lupin & More",
+   "company": "",
+   "country": "India",
+   "city": "",
+   "locationText": "India",
+   "workMode": "",
+   "field": "Life Sciences / Biology",
+   "fields": [
+    "Life Sciences / Biology",
+    "Biotechnology"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": "2026-11-27",
+   "deadlineType": "fixed",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "BioTecNika Times | Online | Bangalore BioTecNika Times For bioscience professionals and biotech industry updates Hi {{name}}, Here are the latest posts from BioTecNika Times. We kept this edition short, text-first, and easy to scan. Story…",
+   "durationText": "",
+   "sourceName": "www.biotecnika.org",
+   "sourceUrl": "https://www.biotecnika.org/2026/11/biotecnika-times-27-11-2026-%e2%82%b92-09-lakh-month-icmr-scientist-jobs-national-zoo-internship-freshers-jobs-at-reliance-life-sciences-eugia-pharma-lupin-more/",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-11-27",
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
+  },
+  {
+   "id": "biotecnika-bioinformatics-jobs-internship-at-clarity-bio-iit-bombay-freshers-1-2-",
+   "title": "Bioinformatics Jobs & Internship at Clarity Bio, IIT Bombay | Freshers & 1-2 Years Experience Apply Now",
+   "company": "",
+   "country": "India",
+   "city": "",
+   "locationText": "India",
+   "workMode": "",
+   "field": "Biotechnology",
+   "fields": [
+    "Biotechnology",
+    "Data Science / AI"
+   ],
+   "degrees": [
+    "M.A. / M.Com / MBA"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "Bioinformatics Jobs & Internship at Clarity Bio, IIT Bombay Clarity Bio, an IIT Bombay-incubated deep tech company, is hiring a Bioinformatician (full-time, 1-2 years experience) and a Data Analyst Intern (6 months, freshers to under 1…",
+   "durationText": "",
+   "sourceName": "www.biotecnika.org",
+   "sourceUrl": "https://www.biotecnika.org/2026/11/clarity-bio-bioinformatics-jobs-mumbai/",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-11-27",
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
+  },
+  {
+   "id": "biotecnika-project-associate-vacancy-at-uoh-upto-48-100-monthly-fellowship",
+   "title": "Project Associate Vacancy at UoH | Upto: ₹48,100 Monthly Fellowship",
+   "company": "",
+   "country": "India",
+   "city": "",
+   "locationText": "India",
+   "workMode": "",
+   "field": "Life Sciences / Biology",
+   "fields": [
+    "Life Sciences / Biology",
+    "Chemistry"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": "2026-11-30",
+   "deadlineType": "recurring",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "Project Associate-I - University of Hyderabad, Department of Biochemistry The University of Hyderabad Project Associate recruitment invites applications from eligible Indian Nationals for 1 Project Associate-I position in the research…",
+   "durationText": "",
+   "sourceName": "www.biotecnika.org",
+   "sourceUrl": "https://www.biotecnika.org/2026/11/university-hyderabad-project-associate-vacancy-2026/",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-11-27",
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "arbeitnow-software-engineering-internship-api-management-tomtom",
@@ -1540,41 +1862,6 @@
    "lastVerified": "2026-11-25"
   },
   {
-   "id": "biotecnika-biotecnika-times-25-11-2026-85-000-month-govt-jobs-nig-intern-japan-su",
-   "title": "BioTecNika Times 25.11.2026: ₹85,000/Month Govt Jobs, NIG-INTERN Japan Summer Internship 2027, P&G R&D Internship, Lupin Freshers Hiring & More",
-   "company": "",
-   "country": "India",
-   "city": "",
-   "locationText": "India",
-   "workMode": "",
-   "field": "Life Sciences / Biology",
-   "fields": [
-    "Life Sciences / Biology",
-    "Biotechnology"
-   ],
-   "degrees": [
-    "All"
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": "2026-11-25",
-   "deadlineType": "fixed",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "BioTecNika Times | Online | Bangalore BioTecNika Times For bioscience professionals and biotech industry updates Hi {{name}}, Here are the latest posts from BioTecNika Times. We kept this edition short, text-first, and easy to scan. Story…",
-   "durationText": "",
-   "sourceName": "www.biotecnika.org",
-   "sourceUrl": "https://www.biotecnika.org/2026/11/biotecnika-times-25-11-2026-%e2%82%b985000-month-govt-jobs-nig-intern-japan-summer-internship-2027-pg-rd-internship-lupin-freshers-hiring-more/",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-11-25",
-   "lastSeenAt": "2026-11-27",
-   "lastVerified": "2026-11-27"
-  },
-  {
    "id": "biotecnika-life-sciences-job-vacancy-at-bric-national-institute-of-plant-genome-r",
    "title": "Life Sciences Job Vacancy at BRIC-National Institute of Plant Genome Research with fellowship of Rs 61,000 /- pm",
    "company": "",
@@ -1708,8 +1995,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-24T15:48:18+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "arbeitnow-working-student-intern-all-genders-electrical-test-systems-instrumenta",
@@ -4861,8 +5148,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-13T12:36:26+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "arbeitnow-data-people-analytics-intern-january-2027-mirakl",
@@ -7376,8 +7663,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "national-scholarship-portal-nsp-apply-for-scholarship",
@@ -7410,8 +7697,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "national-scholarship-portal-nsp-scholarship-eligibility",
@@ -7444,8 +7731,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "ugc-ugc-fellowship-and-research-grants",
@@ -7478,8 +7765,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "ugc-web-portal-for-fellowship-scholarship-legacy-cases",
@@ -7512,8 +7799,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "icmr-national-health-research-programme",
@@ -7546,8 +7833,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "aicte-internship-portal-indian-army-internship-cyber-defence-engineering-cell",
@@ -7580,8 +7867,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "aicte-internship-portal-tulip-smart-cities-internship-ministry-of-housing-urban-affairs",
@@ -7614,8 +7901,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "aicte-internship-portal-cpwd-internship-new-central-public-works-department-mohua",
@@ -7648,8 +7935,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "aicte-internship-portal-national-highways-authority-of-india-internship-nhai-morth-highways-in",
@@ -7682,8 +7969,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "aicte-internship-portal-panchayati-raj-rural-internship-2-5-lakh-gram-panchayats-jal-jeevan",
@@ -7716,8 +8003,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "aicte-internship-portal-amrut-2-0-water-mission-internship-new-mohua-urban-water-sanitation-mi",
@@ -7750,8 +8037,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "aicte-internship-portal-c-dac-dashboard-internships-via-c-dac-nielit-ernet",
@@ -7784,8 +8071,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "aicte-internship-portal-morth-road-transport-internship-road-safety-vahan-green-mobility",
@@ -7818,8 +8105,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "aicte-internship-portal-land-ports-authority-internship-integrated-check-posts-border-trade",
@@ -7852,8 +8139,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "aicte-internship-portal-government-of-maharashtra-internship-higher-technical-education-dept-h",
@@ -7886,8 +8173,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "aicte-internship-portal-internship-report-2025-26-national-placement-state-metrics",
@@ -7923,8 +8210,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "aicte-internship-portal-selected-interns-meet-who-made-it-this-season",
@@ -7960,8 +8247,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "aicte-internship-portal-impact-reports-placement-data-state-by-state",
@@ -7997,8 +8284,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "aicte-internship-portal-amrutam-2-0-pin-well-login-login-well-management-web-admin-portal",
@@ -8034,8 +8321,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "aicte-internship-portal-aicte-super-admin-admin-national-governance-employer-kyc-desk",
@@ -8071,8 +8358,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "aicte-internship-portal-state-admin-desk-nodal-state-nodal-directorate-approvals",
@@ -8108,8 +8395,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "aicte-internship-portal-media-stories-films-photos-and-press",
@@ -8145,8 +8432,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-11-28",
-   "lastVerified": "2026-11-28"
+   "lastSeenAt": "2026-11-29",
+   "lastVerified": "2026-11-29"
   },
   {
    "id": "iisc-bengaluru-iisc-faculty-awarded-royal-society-wolfson-visiting-fellowship-2026",
@@ -8275,7 +8562,7 @@
    "stipendText": "Rs.10,000/- per month",
    "title": "Digital India Internship Scheme",
    "workMode": "On-site",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Engineering"
    ],
@@ -8290,7 +8577,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "",
@@ -8312,7 +8599,7 @@
    "stipendText": "",
    "title": "Digital India Internship Scheme for NIC",
    "workMode": "On-site",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "All"
    ],
@@ -8324,7 +8611,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "",
@@ -8349,7 +8636,7 @@
    "stipendText": "",
    "title": "IndiaAI Fellowship Programme (FutureSkills)",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "All"
    ],
@@ -8362,7 +8649,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "Chennai",
@@ -8386,7 +8673,7 @@
    "stipendText": "Rs 40,000 to Rs 60,000 a month",
    "title": "Post-Baccalaureate Fellowship in Data Science and AI",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Data Science / AI"
    ],
@@ -8398,7 +8685,7 @@
    "deadlineType": "recurring",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "",
@@ -8424,7 +8711,7 @@
    "stipendText": "",
    "title": "DoS/ISRO Internship & Student Project Trainee Schemes",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "All"
    ],
@@ -8436,7 +8723,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "Bengaluru",
@@ -8461,7 +8748,7 @@
    "stipendText": "",
    "title": "DRDO MTRDC Paid Internship Scheme 2026-27",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Engineering"
    ],
@@ -8473,7 +8760,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "",
@@ -8497,7 +8784,7 @@
    "stipendText": "",
    "title": "Student READY Programme (Rural Entrepreneurship Awareness Development Yojana)",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Agriculture"
    ],
@@ -8509,7 +8796,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "",
@@ -8534,7 +8821,7 @@
    "stipendText": "18000 per month (as stated in the SIS 2023-24 notification)",
    "title": "NABARD Student Internship Scheme (SIS)",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Agriculture",
     "Commerce / Management",
@@ -8548,7 +8835,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "",
@@ -8573,7 +8860,7 @@
    "stipendText": "",
    "title": "Student Internship Training Program",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "All"
    ],
@@ -8588,7 +8875,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "Jodhpur",
@@ -8613,7 +8900,7 @@
    "stipendText": "",
    "title": "Internship / Dissertation Training",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Life Sciences / Biology",
     "Biotechnology",
@@ -8628,7 +8915,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "",
@@ -8652,7 +8939,7 @@
    "stipendText": "",
    "title": "Short-Term Studentship (STS)",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Medicine and Health Sciences"
    ],
@@ -8664,7 +8951,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "New Delhi",
@@ -8690,7 +8977,7 @@
    "stipendText": "",
    "title": "Voluntary Internship Programme for Law Students",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Law"
    ],
@@ -8702,7 +8989,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "",
@@ -8724,7 +9011,7 @@
    "stipendText": "",
    "title": "IKS Institutional Internship (BGSamvahan Karyakram-6)",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "All"
    ],
@@ -8736,7 +9023,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "New Delhi",
@@ -8760,7 +9047,7 @@
    "stipendText": "₹25,000 per month",
    "title": "Graduate Media Internship Policy 2020",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Media and Communication"
    ],
@@ -8772,7 +9059,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "",
@@ -8798,7 +9085,7 @@
    "stipendText": "",
    "title": "NITI Aayog Internship Scheme",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "All"
    ],
@@ -8810,7 +9097,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "Mumbai",
@@ -8834,7 +9121,7 @@
    "stipendText": "₹45,000 per month",
    "title": "RBI Research Internship Scheme",
    "workMode": "On-site",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Commerce / Management",
     "Social Sciences and Humanities"
@@ -8847,7 +9134,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "",
@@ -8869,7 +9156,7 @@
    "stipendText": "",
    "title": "CCI Internship Programme",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Commerce / Management",
     "Social Sciences and Humanities"
@@ -8878,11 +9165,11 @@
     "All"
    ],
    "taggingConfidence": "high",
-   "deadline": "2026-11-27",
+   "deadline": "2026-11-28",
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "Bengaluru",
@@ -8907,7 +9194,7 @@
    "stipendText": "₹10,000 per month",
    "title": "Summer Research Fellowship Programme (SRFP) - Life Sciences",
    "workMode": "On-site",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Life Sciences / Biology"
    ],
@@ -8921,7 +9208,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "",
@@ -8946,7 +9233,7 @@
    "stipendText": "Rs. 10,000 per month (DBT share) plus minimum Rs. 12,300 per month (company share)",
    "title": "DBT Biotech Industrial Training Programme (BITP) 2026-27",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Biotechnology"
    ],
@@ -8961,7 +9248,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "Coimbatore",
@@ -8986,7 +9273,7 @@
    "stipendText": "",
    "title": "Student Internship / Project Work at ICFRE-IFGTB",
    "workMode": "On-site",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Forestry",
     "Life Sciences / Biology"
@@ -9000,7 +9287,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "",
@@ -9026,7 +9313,7 @@
    "stipendText": "",
    "title": "FSSAI Internship Scheme",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Data Science / AI"
    ],
@@ -9038,7 +9325,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "",
@@ -9063,7 +9350,7 @@
    "stipendText": "",
    "title": "WII Internship Programme",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Forestry"
    ],
@@ -9076,7 +9363,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "",
@@ -9098,7 +9385,7 @@
    "stipendText": "",
    "title": "NCESS Internship / Training / Dissertation Programme",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Earth Sciences / Geology"
    ],
@@ -9110,7 +9397,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "Ahmedabad",
@@ -9136,7 +9423,7 @@
    "stipendText": "",
    "title": "PRL Summer Internship Programme - Geology / Geophysics",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Earth Sciences / Geology",
     "Physics"
@@ -9149,7 +9436,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "Bengaluru",
@@ -9174,7 +9461,7 @@
    "stipendText": "₹10,000 per month",
    "title": "Summer Research Fellowship Programme (SRFP) - Chemical Sciences",
    "workMode": "On-site",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Chemistry"
    ],
@@ -9187,7 +9474,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "Ahmedabad",
@@ -9213,7 +9500,7 @@
    "stipendText": "",
    "title": "PRL Summer Internship Programme",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Physics"
    ],
@@ -9225,7 +9512,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "",
@@ -9250,7 +9537,7 @@
    "stipendText": "Honorarium of Rs. 9,000",
    "title": "Visiting Students Research Programme (VSRP) - Mathematics",
    "workMode": "On-site",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Mathematics and Statistics"
    ],
@@ -9263,7 +9550,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "id": "biotecnika-fast-sf-2027-focus-area-science-technology-summer-fellowship-iasc-insa",
@@ -9561,7 +9848,7 @@
    "stipendText": "₹10,000 / month",
    "title": "MoEFCC Internship Scheme 2026",
    "workMode": "On-site",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Environmental Science"
    ],
@@ -9573,7 +9860,7 @@
    "deadlineType": "fixed",
    "sourceType": "aggregator",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "",
@@ -9599,7 +9886,7 @@
    "stipendText": "",
    "title": "National Renewable Energy Internship (NREI) Scheme",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Environmental Science"
    ],
@@ -9611,7 +9898,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "",
@@ -9636,7 +9923,7 @@
    "stipendText": "",
    "title": "Environmental Science Internship - Soil Testing & Agronomic Analysis",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Agriculture",
     "Environmental Science"
@@ -9649,7 +9936,7 @@
    "deadlineType": "rolling",
    "sourceType": "aggregator",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "",
@@ -9674,7 +9961,7 @@
    "stipendText": "",
    "title": "Internship at WWF-India",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Environmental Science"
    ],
@@ -9686,7 +9973,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "",
@@ -9711,7 +9998,7 @@
    "stipendText": "",
    "title": "GEER Foundation Internship 2026",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Environmental Science",
     "Education"
@@ -9725,7 +10012,7 @@
    "deadlineType": "rolling",
    "sourceType": "aggregator",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "",
@@ -9750,7 +10037,7 @@
    "stipendText": "",
    "title": "Research Intern - Sustainability and Climate Change",
    "workMode": "Remote",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Environmental Science"
    ],
@@ -9762,7 +10049,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "",
@@ -9784,7 +10071,7 @@
    "stipendText": "",
    "title": "Internship - Climate Change",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Environmental Science"
    ],
@@ -9796,7 +10083,7 @@
    "deadlineType": "rolling",
    "sourceType": "aggregator",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "Jaipur",
@@ -9821,7 +10108,7 @@
    "stipendText": "",
    "title": "Environmental Impact Assessment & Environmental Engineering Internship",
    "workMode": "On-site",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Environmental Science",
     "Engineering"
@@ -9834,7 +10121,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "",
@@ -9859,7 +10146,7 @@
    "stipendText": "",
    "title": "Remote Internship: Environmental Impact Assessment & Environmental Engineering",
    "workMode": "Remote",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Environmental Science",
     "Engineering"
@@ -9872,7 +10159,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   },
   {
    "city": "Bengaluru",
@@ -9894,7 +10181,7 @@
    "stipendText": "",
    "title": "Intern - Industrial Decarbonisation Research",
    "workMode": "",
-   "lastVerified": "2026-11-28",
+   "lastVerified": "2026-11-29",
    "fields": [
     "Environmental Science"
    ],
@@ -9906,7 +10193,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-11-28"
+   "lastSeenAt": "2026-11-29"
   }
  ]
 }
