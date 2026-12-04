@@ -1,6 +1,76 @@
 {
- "generatedAt": "2026-12-03T03:26:29+05:30",
+ "generatedAt": "2026-12-04T06:53:09+05:30",
  "listings": [
+  {
+   "id": "arbeitnow-gtm-internship-peec-ai",
+   "title": "GTM Internship",
+   "company": "Peec AI",
+   "country": "Worldwide",
+   "city": "Berlin",
+   "locationText": "Berlin",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Commerce / Management",
+    "Media and Communication"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "About Peec AI AI search is changing how brands are discovered and chosen. People now ask ChatGPT, Gemini, Claude and Google's AI answers what they used to search for, and AI assistants increasingly shape the journey from discovery to…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/peec-ai/gtm-internship-berlin-476134",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-04T06:53:09+05:30",
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
+  },
+  {
+   "id": "arbeitnow-ai-operations-intern-aptura",
+   "title": "AI Operations Intern",
+   "company": "Aptura",
+   "country": "Worldwide",
+   "city": "London",
+   "locationText": "London",
+   "workMode": "",
+   "field": "Media and Communication",
+   "fields": [
+    "Media and Communication"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "About Aptura At Aptura, we combine domain expertise with proprietary technology to deliver high-quality, domain-specific training data that helps frontier models perform better. At work, we're building a high-performance, people-first…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/aptura/ai-operations-intern-london-399757",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-04T06:53:09+05:30",
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
+  },
   {
    "id": "arbeitnow-founders-associate-intern-paddy",
    "title": "Founders Associate Intern",
@@ -142,6 +212,113 @@
    "firstSeenAt": "2026-12-03T03:26:29+05:30",
    "lastSeenAt": "2026-12-03",
    "lastVerified": "2026-12-03"
+  },
+  {
+   "id": "biotecnika-biotecnika-times-03-12-2026-drdo-paid-internship-freshers-jobs-at-msd-",
+   "title": "BioTecnika Times 03.12.2026: DRDO Paid Internship, Freshers Jobs at MSD & ICON, MAHE PhD Positions, FREE LIVE AI/ML Webinar & More",
+   "company": "",
+   "country": "India",
+   "city": "",
+   "locationText": "India",
+   "workMode": "",
+   "field": "Biotechnology",
+   "fields": [
+    "Biotechnology",
+    "Data Science / AI"
+   ],
+   "degrees": [
+    "M.Sc.",
+    "Ph.D / Research"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": "2026-12-03",
+   "deadlineType": "fixed",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "BioTecNika Times | Online | Bangalore BioTecNika Times For bioscience professionals and biotech industry updates Hi {{name}}, Here are the latest posts from BioTecNika Times. We kept this edition short, text-first, and easy to scan. Story…",
+   "durationText": "",
+   "sourceName": "www.biotecnika.org",
+   "sourceUrl": "https://www.biotecnika.org/2026/12/biotecnika-times-03-12-2026-drdo-paid-internship-freshers-jobs-at-msd-icon-mahe-phd-positions-free-live-ai-ml-webinar-more/",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-03",
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
+  },
+  {
+   "id": "biotecnika-drdo-paid-internship-2026-at-bharathiar-university-msc-students-apply-",
+   "title": "DRDO Paid Internship 2026 at Bharathiar University | MSc Students Apply Now",
+   "company": "",
+   "country": "India",
+   "city": "",
+   "locationText": "India",
+   "workMode": "",
+   "field": "Life Sciences / Biology",
+   "fields": [
+    "Life Sciences / Biology",
+    "Biotechnology",
+    "Chemistry"
+   ],
+   "degrees": [
+    "M.Sc."
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": "2026-12-11",
+   "deadlineType": "fixed",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "DRDO Paid Internship 2026 at Bharathiar University | Student Internship Bharathiar University invites applications for a paid DRDO student internship under the DRDO project \"Development of Novel Antidote(s) For Highly Toxic…",
+   "durationText": "",
+   "sourceName": "www.biotecnika.org",
+   "sourceUrl": "https://www.biotecnika.org/2026/12/drdo-student-internship-bharathiar-university-2026/",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-03",
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
+  },
+  {
+   "id": "biotecnika-internship-at-novonesis-biotechnology-graduates-eligible",
+   "title": "Internship at Novonesis | Biotechnology Graduates Eligible",
+   "company": "",
+   "country": "India",
+   "city": "",
+   "locationText": "India",
+   "workMode": "",
+   "field": "Biotechnology",
+   "fields": [
+    "Biotechnology",
+    "Engineering"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "Biotechnology Internship at Novonesis | Apply Online Novonesis is hiring an Intern for its Bangalore lab involved in enzyme application in biofuels. This Novonesis internship is a full-time, on-site role. Graduates or Post Grad students in…",
+   "durationText": "",
+   "sourceName": "www.biotecnika.org",
+   "sourceUrl": "https://www.biotecnika.org/2026/12/novonesis-internship-bangalore-biotech-graduates/",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-03",
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "arbeitnow-trainee-finanzberatung-junior-finanzberater-bendl-investment-gmbh",
@@ -2495,8 +2672,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-24T15:48:18+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "arbeitnow-working-student-intern-all-genders-electrical-test-systems-instrumenta",
@@ -3325,40 +3502,6 @@
    "durationText": "",
    "sourceName": "www.biotecnika.org",
    "sourceUrl": "https://www.biotecnika.org/2026/11/qc-microbiology-trainee-leben-life-sciences-job/",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-11-23",
-   "lastSeenAt": "2026-11-24",
-   "lastVerified": "2026-11-24"
-  },
-  {
-   "id": "biotecnika-paid-student-internship-at-icar-national-bureau-of-agricultural-insect",
-   "title": "Paid Student Internship at ICAR-National Bureau of Agricultural Insect Resources, Bengaluru | Apply Now",
-   "company": "",
-   "country": "India",
-   "city": "",
-   "locationText": "India",
-   "workMode": "",
-   "field": "Agriculture",
-   "fields": [
-    "Agriculture"
-   ],
-   "degrees": [
-    "All"
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": "2026-11-30",
-   "deadlineType": "fixed",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "Paid Student Internship at ICAR-National Bureau of Agricultural Insect Resources, Bengaluru The ICAR NBAIR internship invites applications for a two-month student internship in Bengaluru. Interested candidates should apply before 30…",
-   "durationText": "",
-   "sourceName": "www.biotecnika.org",
-   "sourceUrl": "https://www.biotecnika.org/2026/11/icar-nbair-internship-2026/",
    "sourceType": "aggregator",
    "status": "active",
    "firstSeenAt": "2026-11-23",
@@ -5026,41 +5169,6 @@
    "durationText": "",
    "sourceName": "www.biotecnika.org",
    "sourceUrl": "https://www.biotecnika.org/2026/11/iav-phd-admission-2027/",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-11-16",
-   "lastSeenAt": "2026-11-17",
-   "lastVerified": "2026-11-17"
-  },
-  {
-   "id": "biotecnika-tmc-actrec-jrf-2027-phd-life-sciences-rs-37-000-fellowship-apply-by-30",
-   "title": "TMC-ACTREC JRF 2027 PhD Life Sciences - Rs 37,000 Fellowship, Apply by 30 Nov",
-   "company": "",
-   "country": "India",
-   "city": "",
-   "locationText": "India",
-   "workMode": "",
-   "field": "Life Sciences / Biology",
-   "fields": [
-    "Life Sciences / Biology",
-    "Education"
-   ],
-   "degrees": [
-    "Ph.D / Research"
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": "2026-11-30",
-   "deadlineType": "fixed",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "TMC-ACTREC JRF 2027 PhD Life Sciences - Rs 37,000 Fellowship, Apply by 30 Nov Advanced Centre for Treatment, Research and Education in Cancer (ACTREC) invites applications for the ACTREC JRF 2027, a Junior Research Fellowship (JRF 2027)…",
-   "durationText": "",
-   "sourceName": "www.biotecnika.org",
-   "sourceUrl": "https://www.biotecnika.org/2026/11/actrec-jrf-2027-phd-life-sciences-fellowship/",
    "sourceType": "aggregator",
    "status": "active",
    "firstSeenAt": "2026-11-16",
@@ -8100,40 +8208,6 @@
    "lastVerified": "2026-11-10"
   },
   {
-   "id": "biotecnika-focus-area-science-technology-summer-fellowship-2027",
-   "title": "Focus Area Science Technology Summer Fellowship 2027",
-   "company": "",
-   "country": "India",
-   "city": "",
-   "locationText": "India",
-   "workMode": "",
-   "field": "Other",
-   "fields": [
-    "All"
-   ],
-   "degrees": [
-    "All"
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": "2026-11-30",
-   "deadlineType": "fixed",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "Focus Area Science Technology Summer Fellowship 2027 Online applications for the Focus Area Science Technology Summer Fellowship 2027 (FAST-SF 2027) are open to eligible students and teachers in the listed North-Eastern and other states…",
-   "durationText": "",
-   "sourceName": "www.biotecnika.org",
-   "sourceUrl": "https://www.biotecnika.org/2026/11/fast-sf-2027-summer-fellowship/",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-11-09",
-   "lastSeenAt": "2026-11-10",
-   "lastVerified": "2026-11-10"
-  },
-  {
    "id": "national-scholarship-portal-nsp-students",
    "title": "Students",
    "company": "National Scholarship Portal",
@@ -8164,8 +8238,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "national-scholarship-portal-nsp-apply-for-scholarship",
@@ -8198,8 +8272,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "national-scholarship-portal-nsp-scholarship-eligibility",
@@ -8232,8 +8306,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "ugc-ugc-fellowship-and-research-grants",
@@ -8266,8 +8340,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "ugc-web-portal-for-fellowship-scholarship-legacy-cases",
@@ -8300,8 +8374,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "icmr-national-health-research-programme",
@@ -8334,8 +8408,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "aicte-internship-portal-indian-army-internship-cyber-defence-engineering-cell",
@@ -8368,8 +8442,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "aicte-internship-portal-tulip-smart-cities-internship-ministry-of-housing-urban-affairs",
@@ -8402,8 +8476,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "aicte-internship-portal-cpwd-internship-new-central-public-works-department-mohua",
@@ -8436,8 +8510,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "aicte-internship-portal-national-highways-authority-of-india-internship-nhai-morth-highways-in",
@@ -8470,8 +8544,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "aicte-internship-portal-panchayati-raj-rural-internship-2-5-lakh-gram-panchayats-jal-jeevan",
@@ -8504,8 +8578,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "aicte-internship-portal-amrut-2-0-water-mission-internship-new-mohua-urban-water-sanitation-mi",
@@ -8538,8 +8612,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "aicte-internship-portal-c-dac-dashboard-internships-via-c-dac-nielit-ernet",
@@ -8572,8 +8646,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "aicte-internship-portal-morth-road-transport-internship-road-safety-vahan-green-mobility",
@@ -8606,8 +8680,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "aicte-internship-portal-land-ports-authority-internship-integrated-check-posts-border-trade",
@@ -8640,8 +8714,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "aicte-internship-portal-government-of-maharashtra-internship-higher-technical-education-dept-h",
@@ -8674,8 +8748,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "aicte-internship-portal-internship-report-2025-26-national-placement-state-metrics",
@@ -8711,8 +8785,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "aicte-internship-portal-selected-interns-meet-who-made-it-this-season",
@@ -8748,8 +8822,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "aicte-internship-portal-impact-reports-placement-data-state-by-state",
@@ -8785,8 +8859,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "aicte-internship-portal-amrutam-2-0-pin-well-login-login-well-management-web-admin-portal",
@@ -8822,8 +8896,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "aicte-internship-portal-aicte-super-admin-admin-national-governance-employer-kyc-desk",
@@ -8859,8 +8933,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "aicte-internship-portal-state-admin-desk-nodal-state-nodal-directorate-approvals",
@@ -8896,8 +8970,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "aicte-internship-portal-media-stories-films-photos-and-press",
@@ -8933,8 +9007,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-03",
-   "lastVerified": "2026-12-03"
+   "lastSeenAt": "2026-12-04",
+   "lastVerified": "2026-12-04"
   },
   {
    "id": "iisc-bengaluru-iisc-faculty-awarded-royal-society-wolfson-visiting-fellowship-2026",
@@ -9063,7 +9137,7 @@
    "stipendText": "Rs.10,000/- per month",
    "title": "Digital India Internship Scheme",
    "workMode": "On-site",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Engineering"
    ],
@@ -9078,7 +9152,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "",
@@ -9100,7 +9174,7 @@
    "stipendText": "",
    "title": "Digital India Internship Scheme for NIC",
    "workMode": "On-site",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "All"
    ],
@@ -9112,7 +9186,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "",
@@ -9137,7 +9211,7 @@
    "stipendText": "",
    "title": "IndiaAI Fellowship Programme (FutureSkills)",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "All"
    ],
@@ -9146,11 +9220,11 @@
     "B.Tech / B.E."
    ],
    "taggingConfidence": "high",
-   "deadline": "2024-06-22",
-   "deadlineType": "fixed",
+   "deadline": null,
+   "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "Chennai",
@@ -9174,7 +9248,7 @@
    "stipendText": "Rs 40,000 to Rs 60,000 a month",
    "title": "Post-Baccalaureate Fellowship in Data Science and AI",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Data Science / AI"
    ],
@@ -9186,7 +9260,7 @@
    "deadlineType": "recurring",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "",
@@ -9212,7 +9286,7 @@
    "stipendText": "",
    "title": "DoS/ISRO Internship & Student Project Trainee Schemes",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "All"
    ],
@@ -9224,7 +9298,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "Bengaluru",
@@ -9249,7 +9323,7 @@
    "stipendText": "",
    "title": "DRDO MTRDC Paid Internship Scheme 2026-27",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Engineering"
    ],
@@ -9261,7 +9335,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "",
@@ -9285,7 +9359,7 @@
    "stipendText": "",
    "title": "Student READY Programme (Rural Entrepreneurship Awareness Development Yojana)",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Agriculture"
    ],
@@ -9297,7 +9371,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "",
@@ -9322,7 +9396,7 @@
    "stipendText": "18000 per month (as stated in the SIS 2023-24 notification)",
    "title": "NABARD Student Internship Scheme (SIS)",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Agriculture",
     "Commerce / Management",
@@ -9336,7 +9410,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "",
@@ -9361,7 +9435,7 @@
    "stipendText": "",
    "title": "Student Internship Training Program",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "All"
    ],
@@ -9376,7 +9450,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "Jodhpur",
@@ -9401,7 +9475,7 @@
    "stipendText": "",
    "title": "Internship / Dissertation Training",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Life Sciences / Biology",
     "Biotechnology",
@@ -9416,7 +9490,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "",
@@ -9440,7 +9514,7 @@
    "stipendText": "",
    "title": "Short-Term Studentship (STS)",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Medicine and Health Sciences"
    ],
@@ -9452,7 +9526,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "New Delhi",
@@ -9478,7 +9552,7 @@
    "stipendText": "",
    "title": "Voluntary Internship Programme for Law Students",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Law"
    ],
@@ -9490,7 +9564,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "",
@@ -9512,7 +9586,7 @@
    "stipendText": "",
    "title": "IKS Institutional Internship (BGSamvahan Karyakram-6)",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "All"
    ],
@@ -9524,7 +9598,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "New Delhi",
@@ -9548,7 +9622,7 @@
    "stipendText": "₹25,000 per month",
    "title": "Graduate Media Internship Policy 2020",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Media and Communication"
    ],
@@ -9560,7 +9634,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "",
@@ -9586,7 +9660,7 @@
    "stipendText": "",
    "title": "NITI Aayog Internship Scheme",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "All"
    ],
@@ -9598,7 +9672,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "Mumbai",
@@ -9622,7 +9696,7 @@
    "stipendText": "₹45,000 per month",
    "title": "RBI Research Internship Scheme",
    "workMode": "On-site",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Commerce / Management",
     "Social Sciences and Humanities"
@@ -9635,7 +9709,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "",
@@ -9657,7 +9731,7 @@
    "stipendText": "",
    "title": "CCI Internship Programme",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Commerce / Management",
     "Social Sciences and Humanities"
@@ -9666,11 +9740,11 @@
     "All"
    ],
    "taggingConfidence": "high",
-   "deadline": "2026-12-02",
+   "deadline": "2026-12-03",
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "Bengaluru",
@@ -9695,7 +9769,7 @@
    "stipendText": "₹10,000 per month",
    "title": "Summer Research Fellowship Programme (SRFP) - Life Sciences",
    "workMode": "On-site",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Life Sciences / Biology"
    ],
@@ -9709,7 +9783,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "",
@@ -9734,7 +9808,7 @@
    "stipendText": "Rs. 10,000 per month (DBT share) plus minimum Rs. 12,300 per month (company share)",
    "title": "DBT Biotech Industrial Training Programme (BITP) 2026-27",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Biotechnology"
    ],
@@ -9749,7 +9823,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "Coimbatore",
@@ -9774,7 +9848,7 @@
    "stipendText": "",
    "title": "Student Internship / Project Work at ICFRE-IFGTB",
    "workMode": "On-site",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Forestry",
     "Life Sciences / Biology"
@@ -9788,7 +9862,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "",
@@ -9814,7 +9888,7 @@
    "stipendText": "",
    "title": "FSSAI Internship Scheme",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Data Science / AI"
    ],
@@ -9826,7 +9900,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "",
@@ -9851,7 +9925,7 @@
    "stipendText": "",
    "title": "WII Internship Programme",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Forestry"
    ],
@@ -9864,7 +9938,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "",
@@ -9886,7 +9960,7 @@
    "stipendText": "",
    "title": "NCESS Internship / Training / Dissertation Programme",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Earth Sciences / Geology"
    ],
@@ -9898,7 +9972,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "Ahmedabad",
@@ -9924,7 +9998,7 @@
    "stipendText": "",
    "title": "PRL Summer Internship Programme - Geology / Geophysics",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Earth Sciences / Geology",
     "Physics"
@@ -9937,7 +10011,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "Bengaluru",
@@ -9962,7 +10036,7 @@
    "stipendText": "₹10,000 per month",
    "title": "Summer Research Fellowship Programme (SRFP) - Chemical Sciences",
    "workMode": "On-site",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Chemistry"
    ],
@@ -9975,7 +10049,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "Ahmedabad",
@@ -10001,7 +10075,7 @@
    "stipendText": "",
    "title": "PRL Summer Internship Programme",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Physics"
    ],
@@ -10013,7 +10087,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "",
@@ -10038,7 +10112,7 @@
    "stipendText": "Honorarium of Rs. 9,000",
    "title": "Visiting Students Research Programme (VSRP) - Mathematics",
    "workMode": "On-site",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Mathematics and Statistics"
    ],
@@ -10051,41 +10125,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
-  },
-  {
-   "id": "biotecnika-fast-sf-2027-focus-area-science-technology-summer-fellowship-iasc-insa",
-   "title": "FAST-SF 2027 - Focus Area Science Technology Summer Fellowship (IASc / INSA / NASI) for Students & Teachers | Apply by 30 Nov 2026",
-   "company": "",
-   "country": "India",
-   "city": "",
-   "locationText": "India",
-   "workMode": "",
-   "field": "Other",
-   "fields": [
-    "All"
-   ],
-   "degrees": [
-    "All"
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": "2026-11-30",
-   "deadlineType": "fixed",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "FAST-SF 2027 Summer Fellowship by IAS, INSA and NASI for Students and Teachers in Selected States The Indian Academy of Sciences, Indian National Science Academy and The National Academy of Sciences, India have announced the FAST SF 2027…",
-   "durationText": "",
-   "sourceName": "www.biotecnika.org",
-   "sourceUrl": "https://www.biotecnika.org/2026/11/fast-sf-2027-summer-fellowship-2/",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-11-08",
-   "lastSeenAt": "2026-11-09",
-   "lastVerified": "2026-11-09"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "id": "arbeitnow-talent-acquisition-intern-trawa",
@@ -10349,7 +10389,7 @@
    "stipendText": "₹10,000 / month",
    "title": "MoEFCC Internship Scheme 2026",
    "workMode": "On-site",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Environmental Science"
    ],
@@ -10361,7 +10401,7 @@
    "deadlineType": "fixed",
    "sourceType": "aggregator",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "",
@@ -10387,7 +10427,7 @@
    "stipendText": "",
    "title": "National Renewable Energy Internship (NREI) Scheme",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Environmental Science"
    ],
@@ -10399,7 +10439,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "",
@@ -10424,7 +10464,7 @@
    "stipendText": "",
    "title": "Environmental Science Internship - Soil Testing & Agronomic Analysis",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Agriculture",
     "Environmental Science"
@@ -10437,7 +10477,7 @@
    "deadlineType": "rolling",
    "sourceType": "aggregator",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "",
@@ -10462,7 +10502,7 @@
    "stipendText": "",
    "title": "Internship at WWF-India",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Environmental Science"
    ],
@@ -10474,7 +10514,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "",
@@ -10499,7 +10539,7 @@
    "stipendText": "",
    "title": "GEER Foundation Internship 2026",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Environmental Science",
     "Education"
@@ -10513,7 +10553,7 @@
    "deadlineType": "rolling",
    "sourceType": "aggregator",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "",
@@ -10538,7 +10578,7 @@
    "stipendText": "",
    "title": "Research Intern - Sustainability and Climate Change",
    "workMode": "Remote",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Environmental Science"
    ],
@@ -10550,7 +10590,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "",
@@ -10572,7 +10612,7 @@
    "stipendText": "",
    "title": "Internship - Climate Change",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Environmental Science"
    ],
@@ -10584,7 +10624,7 @@
    "deadlineType": "rolling",
    "sourceType": "aggregator",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "Jaipur",
@@ -10609,7 +10649,7 @@
    "stipendText": "",
    "title": "Environmental Impact Assessment & Environmental Engineering Internship",
    "workMode": "On-site",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Environmental Science",
     "Engineering"
@@ -10622,7 +10662,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "",
@@ -10647,7 +10687,7 @@
    "stipendText": "",
    "title": "Remote Internship: Environmental Impact Assessment & Environmental Engineering",
    "workMode": "Remote",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Environmental Science",
     "Engineering"
@@ -10660,7 +10700,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   },
   {
    "city": "Bengaluru",
@@ -10682,7 +10722,7 @@
    "stipendText": "",
    "title": "Intern - Industrial Decarbonisation Research",
    "workMode": "",
-   "lastVerified": "2026-12-03",
+   "lastVerified": "2026-12-04",
    "fields": [
     "Environmental Science"
    ],
@@ -10694,7 +10734,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-03"
+   "lastSeenAt": "2026-12-04"
   }
  ]
 }
