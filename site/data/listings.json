@@ -1,6 +1,629 @@
 {
- "generatedAt": "2026-12-17T11:55:27+05:30",
+ "generatedAt": "2026-12-18T11:17:34+05:30",
  "listings": [
+  {
+   "id": "arbeitnow-talent-partner-internship-m-f-d-buena",
+   "title": "Talent Partner Internship (m/f/d)",
+   "company": "Buena",
+   "country": "Worldwide",
+   "city": "Berlin",
+   "locationText": "Berlin",
+   "workMode": "",
+   "field": "Other",
+   "fields": [
+    "All"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "Über Buena Buena (finanziert von Google Ventures) macht alles rund um Immobilien so einfach und transparent wie den Kauf eines ETFs. Ob Suchen, Kaufen oder Finanzieren einer Wohnung. Wir übernehmen deutschlandweit Hausverwaltungen und…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/buena/talent-partner-internship-berlin-274446",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-18T11:17:34+05:30",
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
+  },
+  {
+   "id": "arbeitnow-entrepreneur-in-residence-customer-success-internship-m-w-d-arctory",
+   "title": "Entrepreneur in Residence - Customer Success Internship (m/w/d)",
+   "company": "Arctory",
+   "country": "Worldwide",
+   "city": "Munich",
+   "locationText": "Munich",
+   "workMode": "",
+   "field": "Computer Science / IT",
+   "fields": [
+    "Computer Science / IT",
+    "Engineering",
+    "Commerce / Management"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "Munich · Internship · 6 months · Full-time · On-site 4 days a week · German and English About Arctory Arctory is building the Enterprise OS for manufacturing. In the coming years, factory workers will use one platform to do their jobs…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/arctory/entrepreneur-in-residence-customer-success-internship-munich-202666",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-18T11:17:34+05:30",
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
+  },
+  {
+   "id": "arbeitnow-entrepreneur-in-residence-marketing-events-internship-m-w-d-arctory",
+   "title": "Entrepreneur in Residence - Marketing & Events Internship (m/w/d)",
+   "company": "Arctory",
+   "country": "Worldwide",
+   "city": "Munich",
+   "locationText": "Munich",
+   "workMode": "",
+   "field": "Computer Science / IT",
+   "fields": [
+    "Computer Science / IT",
+    "Commerce / Management"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "Munich · Internship · 6 months · Full-time · On-site 4 days a week · German and English About Arctory Arctory is building the Enterprise OS for manufacturing. In the coming years, factory workers will use one platform to do their jobs…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/arctory/entrepreneur-in-residence-marketing-events-internship-munich-336470",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-18T11:17:34+05:30",
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
+  },
+  {
+   "id": "arbeitnow-automation-electrical-intern-quantumdiamonds",
+   "title": "Automation/Electrical Intern",
+   "company": "Quantumdiamonds",
+   "country": "Worldwide",
+   "city": "Munich HQ",
+   "locationText": "Munich HQ",
+   "workMode": "",
+   "field": "Other",
+   "fields": [
+    "All"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "The role You'll write, test, and debug PLC code and help bring control cabinets and machine subsystems of our Quantum Diamond Microscope to life. Working with electrical, mechanical, and software engineers, you take subsystems from wiring…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/automation-electrical-intern-munich-95667",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-18T11:17:34+05:30",
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
+  },
+  {
+   "id": "arbeitnow-hardware-engineering-intern-quantumdiamonds",
+   "title": "Hardware Engineering Intern",
+   "company": "Quantumdiamonds",
+   "country": "Worldwide",
+   "city": "Munich HQ",
+   "locationText": "Munich HQ",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Physics",
+    "Computer Science / IT",
+    "Engineering"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "The role You'll help design, build and optimize hardware systems around our quantum sensor technology. As part of our Product Development team, you support multiple R&D projects and work with mechanical, electrical and optical engineers…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/hardware-engineering-intern-munich-269069",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-18T11:17:34+05:30",
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
+  },
+  {
+   "id": "arbeitnow-founders-associate-intern-ceo-office-f-m-d-quantumdiamonds",
+   "title": "Founders Associate Intern - CEO Office (f/m/d)",
+   "company": "Quantumdiamonds",
+   "country": "Worldwide",
+   "city": "Munich HQ",
+   "locationText": "Munich HQ",
+   "workMode": "",
+   "field": "Physics",
+   "fields": [
+    "Physics",
+    "Engineering",
+    "Commerce / Management",
+    "Social Sciences and Humanities"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "The role You'll be a flexible right hand to our founders in the CEO Office, owning high-priority topics end to end until they're done. As part of the CEO Office, you work directly with our founders and with our technical, commercial and…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/founders-associate-intern-ceo-office-munich-385673",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-18T11:17:34+05:30",
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
+  },
+  {
+   "id": "arbeitnow-phd-research-intern-niantic-spatial",
+   "title": "PhD Research Intern",
+   "company": "Niantic Spatial",
+   "country": "Worldwide",
+   "city": "London",
+   "locationText": "London",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Computer Science / IT",
+    "Data Science / AI",
+    "Engineering",
+    "Medicine and Health Sciences"
+   ],
+   "degrees": [
+    "Ph.D / Research"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "recurring",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "About Niantic Spatial AI has a blind spot in the physical world, where more than 80% of economic activity happens. It has learned from the text, images and video online, but it still lacks an accurate understanding of physical space…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/niantic-spatial/phd-research-intern-london-76973",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-18T11:17:34+05:30",
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
+  },
+  {
+   "id": "arbeitnow-phd-reconstruction-research-intern-niantic-spatial",
+   "title": "PhD Reconstruction Research Intern",
+   "company": "Niantic Spatial",
+   "country": "Worldwide",
+   "city": "London",
+   "locationText": "London",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Computer Science / IT",
+    "Data Science / AI",
+    "Engineering",
+    "Medicine and Health Sciences"
+   ],
+   "degrees": [
+    "Ph.D / Research"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "recurring",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "About Niantic Spatial AI has a blind spot in the physical world, where more than 80% of economic activity happens. It has learned from the text, images and video online, but it still lacks an accurate understanding of physical space…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/niantic-spatial/phd-reconstruction-research-intern-london-130157",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-18T11:17:34+05:30",
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
+  },
+  {
+   "id": "arbeitnow-phd-localization-research-intern-niantic-spatial",
+   "title": "PhD Localization Research Intern",
+   "company": "Niantic Spatial",
+   "country": "Worldwide",
+   "city": "London",
+   "locationText": "London",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Computer Science / IT",
+    "Data Science / AI",
+    "Engineering",
+    "Medicine and Health Sciences"
+   ],
+   "degrees": [
+    "Ph.D / Research"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "recurring",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "About Niantic Spatial AI has a blind spot in the physical world, where more than 80% of economic activity happens. It has learned from the text, images and video online, but it still lacks an accurate understanding of physical space…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/niantic-spatial/phd-localization-research-intern-london-64255",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-18T11:17:34+05:30",
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
+  },
+  {
+   "id": "arbeitnow-phd-r-d-semantics-intern-niantic-spatial",
+   "title": "PhD R&D Semantics Intern",
+   "company": "Niantic Spatial",
+   "country": "Worldwide",
+   "city": "London",
+   "locationText": "London",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Computer Science / IT",
+    "Data Science / AI",
+    "Engineering",
+    "Medicine and Health Sciences"
+   ],
+   "degrees": [
+    "Ph.D / Research"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "recurring",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "About Niantic Spatial AI has a blind spot in the physical world, where more than 80% of economic activity happens. It has learned from the text, images and video online, but it still lacks an accurate understanding of physical space…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/niantic-spatial/phd-rd-semantics-intern-london-118965",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-18T11:17:34+05:30",
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
+  },
+  {
+   "id": "arbeitnow-process-and-tools-engineer-intern-vestiairecollective",
+   "title": "Process and Tools Engineer Intern",
+   "company": "Vestiairecollective",
+   "country": "Worldwide",
+   "city": "Paris",
+   "locationText": "Paris",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Engineering",
+    "Commerce / Management",
+    "Law",
+    "Media and Communication"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "Vestiaire Collective is the leading global platform for desirable pre-loved fashion and a pioneer in transforming how people consume fashion. Our mission is simple: make circular fashion the norm, not the exception. Through technology…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/vestiairecollective/process-and-tools-engineer-intern-paris-64157",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-18T11:17:34+05:30",
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
+  },
+  {
+   "id": "arbeitnow-forward-deployed-engineer-intern-paris-scoreplay",
+   "title": "Forward Deployed Engineer - Intern (Paris)",
+   "company": "Scoreplay",
+   "country": "Worldwide",
+   "city": "Paris office",
+   "locationText": "Paris office",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Computer Science / IT",
+    "Engineering",
+    "Media and Communication"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "ScorePlay is the AI-powered media infrastructure for sports, built to automate the content operations behind the world's biggest sports organizations. We work with 350+ leagues, competitions, teams and broadcasters - including NBA and NFL…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/scoreplay/forward-deployed-engineer-intern-paris-318771",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-18T11:17:34+05:30",
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
+  },
+  {
+   "id": "arbeitnow-research-internship-remanence",
+   "title": "Research Internship",
+   "company": "Remanence",
+   "country": "Worldwide",
+   "city": "Paris, France",
+   "locationText": "Paris, France",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "Join Remanence as a Research Intern and help push the frontiers of continual learning. Work alongside our research team on post-training, reinforcement learning, and environment synthesis to develop AI agents that learn from real-world…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/remanence/research-internship-paris-196727",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-18T11:17:34+05:30",
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
+  },
+  {
+   "id": "arbeitnow-engineering-internship-remanence",
+   "title": "Engineering Internship",
+   "company": "Remanence",
+   "country": "Worldwide",
+   "city": "Paris, France",
+   "locationText": "Paris, France",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Engineering"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "Join Remanence as an Engineering Intern and help build the next generation of AI systems that learn from real-world experience. Work alongside our engineering team on scalable infrastructure, learning environments, and tools that enable AI…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/remanence/engineering-internship-paris-403090",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-18T11:17:34+05:30",
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
+  },
+  {
+   "id": "arbeitnow-autonomy-engineer-intern-reinforcement-learning-2027-zurich-skydio",
+   "title": "Autonomy Engineer Intern, Reinforcement Learning, 2027 (Zurich)",
+   "company": "Skydio",
+   "country": "Worldwide",
+   "city": "Zurich, Switzerland",
+   "locationText": "Zurich, Switzerland",
+   "workMode": "",
+   "field": "Forestry",
+   "fields": [
+    "Forestry",
+    "Environmental Science",
+    "Computer Science / IT",
+    "Data Science / AI",
+    "Engineering"
+   ],
+   "degrees": [
+    "Ph.D / Research"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.ch/jobs/companies/skydio/autonomy-engineer-intern-reinforcement-learning-2027-zurich-373150",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-18T11:17:34+05:30",
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
+  },
+  {
+   "id": "arbeitnow-autonomy-engineer-intern-simulation-robotics-2027-zurich-skydio",
+   "title": "Autonomy Engineer Intern, Simulation & Robotics, 2027 (Zurich)",
+   "company": "Skydio",
+   "country": "Worldwide",
+   "city": "Zurich, Switzerland",
+   "locationText": "Zurich, Switzerland",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Physics",
+    "Computer Science / IT",
+    "Data Science / AI",
+    "Engineering"
+   ],
+   "degrees": [
+    "Ph.D / Research"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "Skydio is the leading US drone company and the world leader in autonomous flight, the key technology for the future of drones and aerial mobility. The Skydio team combines deep expertise in artificial intelligence, best-in-class hardware…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.ch/jobs/companies/skydio/autonomy-engineer-intern-simulation-robotics-2027-zurich-98157",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-18T11:17:34+05:30",
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
+  },
+  {
+   "id": "arbeitnow-intern-in-data-and-ai-products-80-100-climeworks",
+   "title": "Intern in Data and AI Products (80-100%)",
+   "company": "Climeworks",
+   "country": "Worldwide",
+   "city": "Zurich, Zürich, Switzerland",
+   "locationText": "Zurich, Zürich, Switzerland",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Computer Science / IT",
+    "Data Science / AI",
+    "Engineering"
+   ],
+   "degrees": [
+    "M.Sc.",
+    "B.Sc."
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "Turning Data into Impact: You will work across the full data and AI stack, from raw plant and business data to agents and dashboards, to deliver insights that help Climeworks scale its technology. Data Analytics: You will develop and…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.ch/jobs/companies/climeworks/intern-in-data-and-ai-products-80-100-zurich-223585",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-18T11:17:34+05:30",
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
+  },
   {
    "id": "arbeitnow-robotics-engineering-intern-m-f-d-almetra",
    "title": "Robotics Engineering Intern (m/f/d)",
@@ -475,8 +1098,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-12-16T01:26:00+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "arbeitnow-ai-engineering-internship-paretolabs",
@@ -885,8 +1508,8 @@
    "sourceType": "aggregator",
    "status": "active",
    "firstSeenAt": "2026-12-15",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "biotecnika-biotecnika-times-15-12-2026-1-06-lakh-month-tifr-scientific-officer-jo",
@@ -1102,41 +1725,6 @@
    "firstSeenAt": "2026-12-14T20:15:24+05:30",
    "lastSeenAt": "2026-12-14",
    "lastVerified": "2026-12-14"
-  },
-  {
-   "id": "biotecnika-biotecnika-times-14-12-2026-apprenticeship-at-reliance-life-sciences-j",
-   "title": "BioTecNika Times 14.12.2026: Apprenticeship at Reliance Life Sciences, Japan Summer Research Internship, Paid UNSW Sydney Opportunity, Labcorp & MicroCrispr Fre",
-   "company": "",
-   "country": "India",
-   "city": "",
-   "locationText": "India",
-   "workMode": "",
-   "field": "Life Sciences / Biology",
-   "fields": [
-    "Life Sciences / Biology",
-    "Biotechnology"
-   ],
-   "degrees": [
-    "M.A. / M.Com / MBA"
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": "2026-12-14",
-   "deadlineType": "fixed",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "BioTecNika Times | Online | Bangalore BioTecNika Times For bioscience professionals and biotech industry updates Hi {{name}}, Here are the latest posts from BioTecNika Times. We kept this edition short, text-first, and easy to scan. Story…",
-   "durationText": "",
-   "sourceName": "www.biotecnika.org",
-   "sourceUrl": "https://www.biotecnika.org/2026/12/biotecnika-times-14-12-2026/",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-12-14",
-   "lastSeenAt": "2026-12-16",
-   "lastVerified": "2026-12-16"
   },
   {
    "id": "biotecnika-microbiology-trainee-job-at-therdose-pharma-bsc-msc-freshers-eligible",
@@ -1606,6 +2194,44 @@
    "lastVerified": "2026-12-12"
   },
   {
+   "id": "arbeitnow-intern-molecular-biology-adaptyv",
+   "title": "Intern, Molecular Biology",
+   "company": "Adaptyv",
+   "country": "Worldwide",
+   "city": "Lausanne",
+   "locationText": "Lausanne",
+   "workMode": "",
+   "field": "Life Sciences / Biology",
+   "fields": [
+    "Life Sciences / Biology",
+    "Biotechnology",
+    "Chemistry",
+    "Computer Science / IT"
+   ],
+   "degrees": [
+    "M.Sc.",
+    "B.Sc."
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "Adaptyv is building an automated lab that lets AI agents run biology experiments. We're entering the era of agentic science where AI models can now design novel proteins, propose hypotheses, and iterate on experimental results. But they…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.ch/jobs/companies/adaptyv/intern-molecular-biology-lausanne-467999",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-11T21:07:45+05:30",
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
+  },
+  {
    "id": "arbeitnow-business-operations-intern-working-student-adaptyv",
    "title": "Business Operations (Intern / Working Student)",
    "company": "Adaptyv",
@@ -1681,44 +2307,6 @@
    "lastVerified": "2026-12-11"
   },
   {
-   "id": "arbeitnow-intern-molecular-biology-adaptyv",
-   "title": "Intern, Molecular Biology",
-   "company": "Adaptyv",
-   "country": "Worldwide",
-   "city": "Lausanne",
-   "locationText": "Lausanne",
-   "workMode": "",
-   "field": "Life Sciences / Biology",
-   "fields": [
-    "Life Sciences / Biology",
-    "Biotechnology",
-    "Chemistry",
-    "Computer Science / IT"
-   ],
-   "degrees": [
-    "M.Sc.",
-    "B.Sc."
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": null,
-   "deadlineType": "rolling",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "Adaptyv is building an automated lab that lets AI agents run biology experiments. We're entering the era of agentic science where AI models can now design novel proteins, propose hypotheses, and iterate on experimental results. But they…",
-   "durationText": "",
-   "sourceName": "arbeitnow.com",
-   "sourceUrl": "https://www.arbeitnow.ch/jobs/companies/adaptyv/intern-molecular-biology-lausanne-54439",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-12-11T21:07:45+05:30",
-   "lastSeenAt": "2026-12-11",
-   "lastVerified": "2026-12-11"
-  },
-  {
    "id": "remoteok-1138882",
    "title": "Advertising Content Intern",
    "company": "Benzinga",
@@ -1750,8 +2338,8 @@
    "sourceType": "aggregator",
    "status": "active",
    "firstSeenAt": "2026-12-11",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "biotecnika-life-science-exam-calendar-2027",
@@ -1963,41 +2551,6 @@
    "firstSeenAt": "2026-12-10T20:17:14+05:30",
    "lastSeenAt": "2026-12-10",
    "lastVerified": "2026-12-10"
-  },
-  {
-   "id": "biotecnika-full-time-trainee-opening-at-iqvia-kolkata-apply-online-here",
-   "title": "Full-Time Trainee Opening at IQVIA Kolkata| Apply Online Here",
-   "company": "",
-   "country": "India",
-   "city": "",
-   "locationText": "India",
-   "workMode": "",
-   "field": "Life Sciences / Biology",
-   "fields": [
-    "Life Sciences / Biology",
-    "Medicine and Health Sciences"
-   ],
-   "degrees": [
-    "All"
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": "2026-12-14",
-   "deadlineType": "fixed",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "Safety Associate Trainee (Full-Time) at IQVIA - Kolkata IQVIA is hiring a Safety Associate Trainee (full-time) in Kolkata, West Bengal, India. Candidates must hold a Bachelor's Degree in scientific or healthcare discipline or allied life…",
-   "durationText": "",
-   "sourceName": "www.biotecnika.org",
-   "sourceUrl": "https://www.biotecnika.org/2026/12/full-time-trainee-opening-at-iqvia-kolkata-apply-online-here/",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-12-10",
-   "lastSeenAt": "2026-12-14",
-   "lastVerified": "2026-12-14"
   },
   {
    "id": "arbeitnow-growth-associate-intern-melotech",
@@ -5928,8 +6481,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-24T15:48:18+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "arbeitnow-working-student-intern-all-genders-electrical-test-systems-instrumenta",
@@ -8244,7 +8797,7 @@
    "sourceName": "arbeitnow.com",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/fluid-design-gmbh/internship-experience-design-march-2027-munich-63804",
    "sourceType": "aggregator",
-   "status": "active",
+   "status": "stale",
    "firstSeenAt": "2026-11-17T13:51:16+05:30",
    "lastSeenAt": "2026-11-17",
    "lastVerified": "2026-11-17"
@@ -8285,7 +8838,7 @@
    "sourceName": "arbeitnow.com",
    "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/talos-trading/quantitative-analyst-intern-london-nyc-362806",
    "sourceType": "aggregator",
-   "status": "active",
+   "status": "stale",
    "firstSeenAt": "2026-11-17T13:51:16+05:30",
    "lastSeenAt": "2026-11-17",
    "lastVerified": "2026-11-17"
@@ -8319,7 +8872,7 @@
    "sourceName": "arbeitnow.com",
    "sourceUrl": "https://www.arbeitnow.nl/jobs/companies/modyn-design-that-moves/internship-product-design-product-engineering-or-cmf-geldermalsen-56969",
    "sourceType": "aggregator",
-   "status": "active",
+   "status": "stale",
    "firstSeenAt": "2026-11-17T13:51:16+05:30",
    "lastSeenAt": "2026-11-17",
    "lastVerified": "2026-11-17"
@@ -8426,7 +8979,7 @@
    "sourceName": "www.biotecnika.org",
    "sourceUrl": "https://www.biotecnika.org/2026/11/iav-phd-admission-2027/",
    "sourceType": "aggregator",
-   "status": "active",
+   "status": "stale",
    "firstSeenAt": "2026-11-16",
    "lastSeenAt": "2026-11-17",
    "lastVerified": "2026-11-17"
@@ -8460,7 +9013,7 @@
    "sourceName": "www.biotecnika.org",
    "sourceUrl": "https://www.biotecnika.org/2026/11/csir-iict-phd-positions-hyderabad/",
    "sourceType": "aggregator",
-   "status": "active",
+   "status": "stale",
    "firstSeenAt": "2026-11-16",
    "lastSeenAt": "2026-11-17",
    "lastVerified": "2026-11-17"
@@ -8496,7 +9049,7 @@
    "sourceName": "arbeitnow.com",
    "sourceUrl": "https://www.arbeitnow.nl/jobs/companies/blocktech/ai-quantitative-researcher-internship-27-amsterdam-178821",
    "sourceType": "aggregator",
-   "status": "active",
+   "status": "stale",
    "firstSeenAt": "2026-11-15T12:30:32+05:30",
    "lastSeenAt": "2026-11-17",
    "lastVerified": "2026-11-17"
@@ -10347,41 +10900,6 @@
    "lastVerified": "2026-11-13"
   },
   {
-   "id": "biotecnika-nipgr-delhi-student-trainee-walk-in-14-dec-final-year-b-tech-m-sc-biot",
-   "title": "NIPGR Delhi Student Trainee Walk-In 14 Dec - Final-Year B.Tech/M.Sc Biotech",
-   "company": "",
-   "country": "India",
-   "city": "",
-   "locationText": "India",
-   "workMode": "",
-   "field": "Biotechnology",
-   "fields": [
-    "Biotechnology"
-   ],
-   "degrees": [
-    "B.Tech / B.E.",
-    "M.Sc."
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": "2026-12-14",
-   "deadlineType": "fixed",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "NIPGR Delhi Student Trainee Walk-In on 14 December 2026 BRIC-National Institute of Plant Genome Research (NIPGR) is conducting the NIPGR Student Trainee Walk-In in New Delhi. Final-year B.Tech/M.Sc students are eligible to apply. Walk-in…",
-   "durationText": "",
-   "sourceName": "www.biotecnika.org",
-   "sourceUrl": "https://www.biotecnika.org/2026/11/nipgr-student-trainee-walk-in-2026/",
-   "sourceType": "aggregator",
-   "status": "stale",
-   "firstSeenAt": "2026-11-12",
-   "lastSeenAt": "2026-11-13",
-   "lastVerified": "2026-11-13"
-  },
-  {
    "id": "biotecnika-summer-research-internship-at-max-planck-society-get-monthly-stipend-f",
    "title": "Summer Research Internship at Max Planck Society | Get Monthly Stipend for Bachelor's & Master's Students",
    "company": "",
@@ -11494,8 +12012,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "national-scholarship-portal-nsp-apply-for-scholarship",
@@ -11528,8 +12046,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "national-scholarship-portal-nsp-scholarship-eligibility",
@@ -11562,8 +12080,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "ugc-ugc-fellowship-and-research-grants",
@@ -11596,8 +12114,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "ugc-web-portal-for-fellowship-scholarship-legacy-cases",
@@ -11630,8 +12148,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "icmr-national-health-research-programme",
@@ -11664,8 +12182,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "aicte-internship-portal-indian-army-internship-cyber-defence-engineering-cell",
@@ -11698,8 +12216,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "aicte-internship-portal-tulip-smart-cities-internship-ministry-of-housing-urban-affairs",
@@ -11732,8 +12250,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "aicte-internship-portal-cpwd-internship-new-central-public-works-department-mohua",
@@ -11766,8 +12284,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "aicte-internship-portal-national-highways-authority-of-india-internship-nhai-morth-highways-in",
@@ -11800,8 +12318,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "aicte-internship-portal-panchayati-raj-rural-internship-2-5-lakh-gram-panchayats-jal-jeevan",
@@ -11834,8 +12352,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "aicte-internship-portal-amrut-2-0-water-mission-internship-new-mohua-urban-water-sanitation-mi",
@@ -11868,8 +12386,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "aicte-internship-portal-c-dac-dashboard-internships-via-c-dac-nielit-ernet",
@@ -11902,8 +12420,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "aicte-internship-portal-morth-road-transport-internship-road-safety-vahan-green-mobility",
@@ -11936,8 +12454,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "aicte-internship-portal-land-ports-authority-internship-integrated-check-posts-border-trade",
@@ -11970,8 +12488,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "aicte-internship-portal-government-of-maharashtra-internship-higher-technical-education-dept-h",
@@ -12004,8 +12522,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "aicte-internship-portal-internship-report-2025-26-national-placement-state-metrics",
@@ -12041,8 +12559,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "aicte-internship-portal-selected-interns-meet-who-made-it-this-season",
@@ -12078,8 +12596,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "aicte-internship-portal-impact-reports-placement-data-state-by-state",
@@ -12115,8 +12633,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "aicte-internship-portal-amrutam-2-0-pin-well-login-login-well-management-web-admin-portal",
@@ -12152,8 +12670,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "aicte-internship-portal-aicte-super-admin-admin-national-governance-employer-kyc-desk",
@@ -12189,8 +12707,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "aicte-internship-portal-state-admin-desk-nodal-state-nodal-directorate-approvals",
@@ -12226,8 +12744,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "aicte-internship-portal-media-stories-films-photos-and-press",
@@ -12263,8 +12781,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-17",
-   "lastVerified": "2026-12-17"
+   "lastSeenAt": "2026-12-18",
+   "lastVerified": "2026-12-18"
   },
   {
    "id": "iisc-bengaluru-iisc-faculty-awarded-royal-society-wolfson-visiting-fellowship-2026",
@@ -12393,7 +12911,7 @@
    "stipendText": "Rs.10,000/- per month",
    "title": "Digital India Internship Scheme",
    "workMode": "On-site",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Engineering"
    ],
@@ -12408,7 +12926,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "",
@@ -12430,7 +12948,7 @@
    "stipendText": "",
    "title": "Digital India Internship Scheme for NIC",
    "workMode": "On-site",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "All"
    ],
@@ -12442,7 +12960,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "",
@@ -12467,7 +12985,7 @@
    "stipendText": "",
    "title": "IndiaAI Fellowship Programme (FutureSkills)",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "All"
    ],
@@ -12480,7 +12998,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "Chennai",
@@ -12504,7 +13022,7 @@
    "stipendText": "Rs 40,000 to Rs 60,000 a month",
    "title": "Post-Baccalaureate Fellowship in Data Science and AI",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Data Science / AI"
    ],
@@ -12516,7 +13034,7 @@
    "deadlineType": "recurring",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "",
@@ -12542,7 +13060,7 @@
    "stipendText": "",
    "title": "DoS/ISRO Internship & Student Project Trainee Schemes",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "All"
    ],
@@ -12554,7 +13072,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "Bengaluru",
@@ -12579,7 +13097,7 @@
    "stipendText": "",
    "title": "DRDO MTRDC Paid Internship Scheme 2026-27",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Engineering"
    ],
@@ -12591,7 +13109,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "",
@@ -12615,7 +13133,7 @@
    "stipendText": "",
    "title": "Student READY Programme (Rural Entrepreneurship Awareness Development Yojana)",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Agriculture"
    ],
@@ -12627,7 +13145,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "",
@@ -12652,7 +13170,7 @@
    "stipendText": "18000 per month (as stated in the SIS 2023-24 notification)",
    "title": "NABARD Student Internship Scheme (SIS)",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Agriculture",
     "Commerce / Management",
@@ -12666,7 +13184,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "",
@@ -12691,7 +13209,7 @@
    "stipendText": "",
    "title": "Student Internship Training Program",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "All"
    ],
@@ -12706,7 +13224,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "Jodhpur",
@@ -12731,7 +13249,7 @@
    "stipendText": "",
    "title": "Internship / Dissertation Training",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Life Sciences / Biology",
     "Biotechnology",
@@ -12746,7 +13264,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "",
@@ -12770,7 +13288,7 @@
    "stipendText": "",
    "title": "Short-Term Studentship (STS)",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Medicine and Health Sciences"
    ],
@@ -12782,7 +13300,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "New Delhi",
@@ -12808,7 +13326,7 @@
    "stipendText": "",
    "title": "Voluntary Internship Programme for Law Students",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Law"
    ],
@@ -12820,7 +13338,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "",
@@ -12842,7 +13360,7 @@
    "stipendText": "",
    "title": "IKS Institutional Internship (BGSamvahan Karyakram-6)",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "All"
    ],
@@ -12854,7 +13372,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "New Delhi",
@@ -12878,7 +13396,7 @@
    "stipendText": "₹25,000 per month",
    "title": "Graduate Media Internship Policy 2020",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Media and Communication"
    ],
@@ -12890,7 +13408,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "",
@@ -12916,7 +13434,7 @@
    "stipendText": "",
    "title": "NITI Aayog Internship Scheme",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "All"
    ],
@@ -12928,7 +13446,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "Mumbai",
@@ -12952,7 +13470,7 @@
    "stipendText": "₹45,000 per month",
    "title": "RBI Research Internship Scheme",
    "workMode": "On-site",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Commerce / Management",
     "Social Sciences and Humanities"
@@ -12965,7 +13483,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "",
@@ -12987,7 +13505,7 @@
    "stipendText": "",
    "title": "CCI Internship Programme",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Commerce / Management",
     "Social Sciences and Humanities"
@@ -12996,11 +13514,11 @@
     "All"
    ],
    "taggingConfidence": "high",
-   "deadline": "2026-12-16",
+   "deadline": "2026-12-17",
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "Bengaluru",
@@ -13025,7 +13543,7 @@
    "stipendText": "₹10,000 per month",
    "title": "Summer Research Fellowship Programme (SRFP) - Life Sciences",
    "workMode": "On-site",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Life Sciences / Biology"
    ],
@@ -13039,7 +13557,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "",
@@ -13064,7 +13582,7 @@
    "stipendText": "Rs. 10,000 per month (DBT share) plus minimum Rs. 12,300 per month (company share)",
    "title": "DBT Biotech Industrial Training Programme (BITP) 2026-27",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Biotechnology"
    ],
@@ -13079,7 +13597,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "Coimbatore",
@@ -13104,7 +13622,7 @@
    "stipendText": "",
    "title": "Student Internship / Project Work at ICFRE-IFGTB",
    "workMode": "On-site",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Forestry",
     "Life Sciences / Biology"
@@ -13118,7 +13636,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "",
@@ -13144,7 +13662,7 @@
    "stipendText": "",
    "title": "FSSAI Internship Scheme",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Data Science / AI"
    ],
@@ -13156,7 +13674,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "",
@@ -13181,7 +13699,7 @@
    "stipendText": "",
    "title": "WII Internship Programme",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Forestry"
    ],
@@ -13194,7 +13712,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "",
@@ -13216,7 +13734,7 @@
    "stipendText": "",
    "title": "NCESS Internship / Training / Dissertation Programme",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Earth Sciences / Geology"
    ],
@@ -13228,7 +13746,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "Ahmedabad",
@@ -13254,7 +13772,7 @@
    "stipendText": "",
    "title": "PRL Summer Internship Programme - Geology / Geophysics",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Earth Sciences / Geology",
     "Physics"
@@ -13267,7 +13785,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "Bengaluru",
@@ -13292,7 +13810,7 @@
    "stipendText": "₹10,000 per month",
    "title": "Summer Research Fellowship Programme (SRFP) - Chemical Sciences",
    "workMode": "On-site",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Chemistry"
    ],
@@ -13305,7 +13823,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "Ahmedabad",
@@ -13331,7 +13849,7 @@
    "stipendText": "",
    "title": "PRL Summer Internship Programme",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Physics"
    ],
@@ -13343,7 +13861,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "",
@@ -13368,7 +13886,7 @@
    "stipendText": "Honorarium of Rs. 9,000",
    "title": "Visiting Students Research Programme (VSRP) - Mathematics",
    "workMode": "On-site",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Mathematics and Statistics"
    ],
@@ -13381,7 +13899,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "id": "arbeitnow-talent-acquisition-intern-trawa",
@@ -13645,7 +14163,7 @@
    "stipendText": "₹10,000 / month",
    "title": "MoEFCC Internship Scheme 2026",
    "workMode": "On-site",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Environmental Science"
    ],
@@ -13657,7 +14175,7 @@
    "deadlineType": "fixed",
    "sourceType": "aggregator",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "",
@@ -13683,7 +14201,7 @@
    "stipendText": "",
    "title": "National Renewable Energy Internship (NREI) Scheme",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Environmental Science"
    ],
@@ -13695,7 +14213,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "",
@@ -13720,7 +14238,7 @@
    "stipendText": "",
    "title": "Environmental Science Internship - Soil Testing & Agronomic Analysis",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Agriculture",
     "Environmental Science"
@@ -13733,7 +14251,7 @@
    "deadlineType": "rolling",
    "sourceType": "aggregator",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "",
@@ -13758,7 +14276,7 @@
    "stipendText": "",
    "title": "Internship at WWF-India",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Environmental Science"
    ],
@@ -13770,7 +14288,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "",
@@ -13795,7 +14313,7 @@
    "stipendText": "",
    "title": "GEER Foundation Internship 2026",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Environmental Science",
     "Education"
@@ -13809,7 +14327,7 @@
    "deadlineType": "rolling",
    "sourceType": "aggregator",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "",
@@ -13834,7 +14352,7 @@
    "stipendText": "",
    "title": "Research Intern - Sustainability and Climate Change",
    "workMode": "Remote",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Environmental Science"
    ],
@@ -13846,7 +14364,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "",
@@ -13868,7 +14386,7 @@
    "stipendText": "",
    "title": "Internship - Climate Change",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Environmental Science"
    ],
@@ -13880,7 +14398,7 @@
    "deadlineType": "rolling",
    "sourceType": "aggregator",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "Jaipur",
@@ -13905,7 +14423,7 @@
    "stipendText": "",
    "title": "Environmental Impact Assessment & Environmental Engineering Internship",
    "workMode": "On-site",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Environmental Science",
     "Engineering"
@@ -13918,7 +14436,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "",
@@ -13943,7 +14461,7 @@
    "stipendText": "",
    "title": "Remote Internship: Environmental Impact Assessment & Environmental Engineering",
    "workMode": "Remote",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Environmental Science",
     "Engineering"
@@ -13956,7 +14474,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   },
   {
    "city": "Bengaluru",
@@ -13978,7 +14496,7 @@
    "stipendText": "",
    "title": "Intern - Industrial Decarbonisation Research",
    "workMode": "",
-   "lastVerified": "2026-12-17",
+   "lastVerified": "2026-12-18",
    "fields": [
     "Environmental Science"
    ],
@@ -13990,7 +14508,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-17"
+   "lastSeenAt": "2026-12-18"
   }
  ]
 }
