@@ -1,6 +1,156 @@
 {
- "generatedAt": "2026-12-26T12:00:10+05:30",
+ "generatedAt": "2026-12-27T11:50:41+05:30",
  "listings": [
+  {
+   "id": "arbeitnow-people-ops-intern-taktile",
+   "title": "People Ops Intern",
+   "company": "Taktile",
+   "country": "Worldwide",
+   "city": "Berlin Office",
+   "locationText": "Berlin Office",
+   "workMode": "",
+   "field": "Computer Science / IT",
+   "fields": [
+    "Computer Science / IT",
+    "Commerce / Management",
+    "Social Sciences and Humanities",
+    "Law",
+    "Education"
+   ],
+   "degrees": [
+    "M.A. / M.Com / MBA"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "About The Role Taktile empowers financial institutions to transform into truly AI-native organizations. We're growing rapidly with enterprise customers across banks and insurance companies, and we're looking for an People Ops Intern to be…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/taktile/people-ops-intern-berlin-429320",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-27T11:50:41+05:30",
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
+  },
+  {
+   "id": "arbeitnow-intern-machine-learning-12-months-m-f-d-quantum-systems-gmbh",
+   "title": "Intern - Machine Learning 12 months (m/f/d)",
+   "company": "Quantum-Systems GmbH",
+   "country": "Worldwide",
+   "city": "Gilching, Bayern, Germany",
+   "locationText": "Gilching, Bayern, Germany",
+   "workMode": "",
+   "field": "Environmental Science",
+   "fields": [
+    "Environmental Science",
+    "Earth Sciences / Geology",
+    "Physics",
+    "Computer Science / IT",
+    "Data Science / AI",
+    "Engineering"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "About the role: Join the Machine Learning department at Quantum Systems and contribute to autonomy and perception functions for our unmanned vehicles across air, land and sea domains. During this 12-month internship, you will work with…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/intern-machine-learning-12-months-gilching-262891",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-27T11:50:41+05:30",
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
+  },
+  {
+   "id": "arbeitnow-growth-marketing-intern-discovery-remote-reedsy",
+   "title": "Growth Marketing Intern (Discovery) - Remote",
+   "company": "Reedsy",
+   "country": "Worldwide",
+   "city": "United Kingdom",
+   "locationText": "United Kingdom",
+   "workMode": "",
+   "field": "Mathematics and Statistics",
+   "fields": [
+    "Mathematics and Statistics",
+    "Commerce / Management"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "About Reedsy We're here to give authors the tools and resources they need to create beautiful books. Our marketplace gathers the industry's best publishing professionals - the likes of Neil Gaiman's editor, Nora Roberts' book marketer, and…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.co.uk/jobs/companies/reedsy/growth-marketing-intern-discovery-remote-united-kingdom-353506",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-27T11:50:41+05:30",
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
+  },
+  {
+   "id": "arbeitnow-commercial-counsel-fellowship-runway",
+   "title": "Commercial Counsel Fellowship",
+   "company": "Runway",
+   "country": "Worldwide",
+   "city": "Hybrid",
+   "locationText": "Hybrid",
+   "workMode": "",
+   "field": "Computer Science / IT",
+   "fields": [
+    "Computer Science / IT",
+    "Data Science / AI",
+    "Engineering",
+    "Commerce / Management",
+    "Law"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "We are building AI to simulate the world through merging art and science. We believe that world models are at the frontier of progress in artificial intelligence. Language models alone won't solve the world's hardest problems - robotics…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/runway/commercial-counsel-fellowship-hybrid-17434",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-27T11:50:41+05:30",
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
+  },
   {
    "id": "arbeitnow-marketing-communication-internship-6-months-alta-ares",
    "title": "Marketing & Communication - Internship (6 months)",
@@ -36,8 +186,110 @@
    "sourceType": "aggregator",
    "status": "active",
    "firstSeenAt": "2026-12-26T12:00:10+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
+  },
+  {
+   "id": "arbeitnow-founder-associate-intern-ai-first-startup-heyela-ai-ag",
+   "title": "Founder Associate Intern (AI-First Startup)",
+   "company": "HeyEla AI AG",
+   "country": "Worldwide",
+   "city": "Zürich",
+   "locationText": "Zürich",
+   "workMode": "Remote",
+   "field": "Commerce / Management",
+   "fields": [
+    "Commerce / Management"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "About HeyEla HeyEla is a Swiss AI platform for boards and management teams. It records meetings, transcribes them automatically, even in Swiss German, and turns them into minutes, decisions and tasks. More than 80 organisations use it. We…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.ch/jobs/companies/heyela-ai-ag/founder-associate-intern-ai-first-startup-zurich-432965",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-26T12:00:10+05:30",
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
+  },
+  {
+   "id": "arbeitnow-mandatory-internship-overall-aircraft-design-all-genders-v-ridion",
+   "title": "Mandatory Internship Overall Aircraft Design (all genders)",
+   "company": "væridion",
+   "country": "Worldwide",
+   "city": "Delft",
+   "locationText": "Delft",
+   "workMode": "",
+   "field": "Other",
+   "fields": [
+    "All"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "Your Mission: Be part of aviation history at VÆRIDION, where we're pioneering the world's first electric nine-seater aircraft! As an Overall Aircraft Design Intern (all genders) , you will join our Central Engineering team and support…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.nl/jobs/companies/vaeridion/mandatory-internship-overall-aircraft-design-all-genders-delft-374636",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-26T12:00:10+05:30",
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
+  },
+  {
+   "id": "arbeitnow-trainee-consultant-microsoft-ce-ai-maart-2027-program-hsogroupbv",
+   "title": "Trainee Consultant Microsoft CE & AI (maart 2027 Program)",
+   "company": "Hsogroupbv",
+   "country": "Worldwide",
+   "city": "Veenendaal",
+   "locationText": "Veenendaal",
+   "workMode": "",
+   "field": "Other",
+   "fields": [
+    "All"
+   ],
+   "degrees": [
+    "All"
+   ],
+   "taggingConfidence": "low",
+   "kind": "Internship",
+   "paid": false,
+   "stipendText": "",
+   "deadlineText": "",
+   "deadline": null,
+   "deadlineType": "rolling",
+   "eligibilityText": "",
+   "levels": [],
+   "descriptionSnippet": "<p><em><strong>Afgestudeerd? What's next? Stap in bij het HSO Young Professional Program! Kickstart je IT-carrière ! Klaar voor de reis? Join the journey to explore!</strong></em></p> <p>Start jouw carrière als Functioneel Consultant bij…",
+   "durationText": "",
+   "sourceName": "arbeitnow.com",
+   "sourceUrl": "https://www.arbeitnow.nl/jobs/companies/hsogroupbv/trainee-consultant-microsoft-ce-ai-maart-2027-program-veenendaal-407474",
+   "sourceType": "aggregator",
+   "status": "active",
+   "firstSeenAt": "2026-12-26T12:00:10+05:30",
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "arbeitnow-security-associate-internship-alan",
@@ -79,106 +331,38 @@
    "lastVerified": "2026-12-26"
   },
   {
-   "id": "arbeitnow-founder-associate-intern-ai-first-startup-heyela-ai-ag",
-   "title": "Founder Associate Intern (AI-First Startup)",
-   "company": "HeyEla AI AG",
-   "country": "Worldwide",
-   "city": "Zürich",
-   "locationText": "Zürich",
-   "workMode": "Remote",
-   "field": "Commerce / Management",
-   "fields": [
-    "Commerce / Management"
-   ],
-   "degrees": [
-    "All"
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": null,
-   "deadlineType": "rolling",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "About HeyEla HeyEla is a Swiss AI platform for boards and management teams. It records meetings, transcribes them automatically, even in Swiss German, and turns them into minutes, decisions and tasks. More than 80 organisations use it. We…",
-   "durationText": "",
-   "sourceName": "arbeitnow.com",
-   "sourceUrl": "https://www.arbeitnow.ch/jobs/companies/heyela-ai-ag/founder-associate-intern-ai-first-startup-zurich-432965",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-12-26T12:00:10+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
-  },
-  {
-   "id": "arbeitnow-mandatory-internship-overall-aircraft-design-all-genders-v-ridion",
-   "title": "Mandatory Internship Overall Aircraft Design (all genders)",
-   "company": "væridion",
-   "country": "Worldwide",
-   "city": "Delft",
-   "locationText": "Delft",
+   "id": "ugc-ugc-public-notice-regarding-result-of-ishan-uday-scholarship-for-ner-f",
+   "title": "UGC Public Notice regarding: Result of Ishan Uday Scholarship for NER for the Academic year 2025-26",
+   "company": "University Grants Commission (UGC)",
+   "country": "India",
+   "city": "",
+   "locationText": "India",
    "workMode": "",
-   "field": "Other",
+   "field": "Education",
    "fields": [
-    "All"
+    "Education"
    ],
    "degrees": [
     "All"
    ],
-   "taggingConfidence": "low",
+   "taggingConfidence": "high",
    "kind": "Internship",
    "paid": false,
    "stipendText": "",
    "deadlineText": "",
-   "deadline": null,
-   "deadlineType": "rolling",
-   "eligibilityText": "",
+   "deadline": "2026-12-24",
+   "deadlineType": "fixed",
+   "eligibilityText": "UGC letter regarding: Observance of Veer Baal Diwas 2026 Published on : 24/12/2026 UGC letter regarding: Online Competitions and activities on MyGov and MyBharat portals during the 78th Republic Day Celebrations 2027. Published on : 18/12/2026 UGC letter regarding: Organisation of \"Yuva Swadeshi Sankalp Daud\" on the occasion of National Youth Day (12th January, 2027). Published on : 16/12/2026 UGC",
    "levels": [],
-   "descriptionSnippet": "Your Mission: Be part of aviation history at VÆRIDION, where we're pioneering the world's first electric nine-seater aircraft! As an Overall Aircraft Design Intern (all genders) , you will join our Central Engineering team and support…",
+   "descriptionSnippet": "UGC letter regarding: Observance of Veer Baal Diwas 2026 Published on : 24/12/2026 UGC letter regarding: Online Competitions and activities on MyGov and MyBharat portals during the 78th Republic Day Celebrations 2027. Published on …",
    "durationText": "",
-   "sourceName": "arbeitnow.com",
-   "sourceUrl": "https://www.arbeitnow.nl/jobs/companies/vaeridion/mandatory-internship-overall-aircraft-design-all-genders-delft-374636",
-   "sourceType": "aggregator",
+   "sourceName": "www.ugc.gov.in",
+   "sourceUrl": "https://www.ugc.gov.in/pdfnews/9006250_Ishan-Uday-Scholarship-for-NER.pdf",
+   "sourceType": "official",
    "status": "active",
-   "firstSeenAt": "2026-12-26T12:00:10+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
-  },
-  {
-   "id": "arbeitnow-trainee-consultant-microsoft-ce-ai-maart-2027-program-hsogroupbv",
-   "title": "Trainee Consultant Microsoft CE & AI (maart 2027 Program)",
-   "company": "Hsogroupbv",
-   "country": "Worldwide",
-   "city": "Veenendaal",
-   "locationText": "Veenendaal",
-   "workMode": "",
-   "field": "Other",
-   "fields": [
-    "All"
-   ],
-   "degrees": [
-    "All"
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": null,
-   "deadlineType": "rolling",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "<p><em><strong>Afgestudeerd? What's next? Stap in bij het HSO Young Professional Program! Kickstart je IT-carrière ! Klaar voor de reis? Join the journey to explore!</strong></em></p> <p>Start jouw carrière als Functioneel Consultant bij…",
-   "durationText": "",
-   "sourceName": "arbeitnow.com",
-   "sourceUrl": "https://www.arbeitnow.nl/jobs/companies/hsogroupbv/trainee-consultant-microsoft-ce-ai-maart-2027-program-veenendaal-407474",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-12-26T12:00:10+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "firstSeenAt": "2026-12-25T12:18:44+05:30",
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "arbeitnow-unity-intern-wearebeyondsports",
@@ -210,40 +394,6 @@
    "sourceName": "arbeitnow.com",
    "sourceUrl": "https://www.arbeitnow.nl/jobs/companies/wearebeyondsports/unity-intern-alkmaar-193581",
    "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-12-25T12:18:44+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
-  },
-  {
-   "id": "ugc-ugc-public-notice-regarding-result-of-ishan-uday-scholarship-for-ner-f",
-   "title": "UGC Public Notice regarding: Result of Ishan Uday Scholarship for NER for the Academic year 2025-26",
-   "company": "University Grants Commission (UGC)",
-   "country": "India",
-   "city": "",
-   "locationText": "India",
-   "workMode": "",
-   "field": "Education",
-   "fields": [
-    "Education"
-   ],
-   "degrees": [
-    "All"
-   ],
-   "taggingConfidence": "high",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": "2026-12-24",
-   "deadlineType": "fixed",
-   "eligibilityText": "UGC letter regarding: Observance of Veer Baal Diwas 2026 Published on : 24/12/2026 UGC letter regarding: Online Competitions and activities on MyGov and MyBharat portals during the 78th Republic Day Celebrations 2027. Published on : 18/12/2026 UGC letter regarding: Organisation of \"Yuva Swadeshi Sankalp Daud\" on the occasion of National Youth Day (12th January, 2027). Published on : 16/12/2026 UGC",
-   "levels": [],
-   "descriptionSnippet": "UGC letter regarding: Observance of Veer Baal Diwas 2026 Published on : 24/12/2026 UGC letter regarding: Online Competitions and activities on MyGov and MyBharat portals during the 78th Republic Day Celebrations 2027. Published on …",
-   "durationText": "",
-   "sourceName": "www.ugc.gov.in",
-   "sourceUrl": "https://www.ugc.gov.in/pdfnews/9006250_Ishan-Uday-Scholarship-for-NER.pdf",
-   "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-12-25T12:18:44+05:30",
    "lastSeenAt": "2026-12-26",
@@ -605,8 +755,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-12-24T12:06:06+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "arbeitnow-trade-marketing-intern-m-f-d-yepoda",
@@ -4085,40 +4235,6 @@
    "lastVerified": "2026-12-14"
   },
   {
-   "id": "biotecnika-paid-govt-internship-at-food-safety-standards-authority-of-india-fssai",
-   "title": "Paid Govt Internship at Food Safety & Standards Authority of India (FSSAI) | Apply Online Here",
-   "company": "",
-   "country": "India",
-   "city": "",
-   "locationText": "India",
-   "workMode": "",
-   "field": "Food Technology",
-   "fields": [
-    "Food Technology"
-   ],
-   "degrees": [
-    "All"
-   ],
-   "taggingConfidence": "low",
-   "kind": "Internship",
-   "paid": false,
-   "stipendText": "",
-   "deadlineText": "",
-   "deadline": "2026-12-23",
-   "deadlineType": "fixed",
-   "eligibilityText": "",
-   "levels": [],
-   "descriptionSnippet": "Internship at Food Safety & Standards Authority of India (FSSAI) | January-March 2027 FSSAI is accepting internship applications under the Internship Scheme 2024 for the quarter January-March 2027. Eligible full-time graduate and…",
-   "durationText": "",
-   "sourceName": "www.biotecnika.org",
-   "sourceUrl": "https://www.biotecnika.org/2026/12/paid-govt-internship-at-food-safety-standards-authority-of-india-fssai-apply-online-here/",
-   "sourceType": "aggregator",
-   "status": "active",
-   "firstSeenAt": "2026-12-11",
-   "lastSeenAt": "2026-12-14",
-   "lastVerified": "2026-12-14"
-  },
-  {
    "id": "arbeitnow-software-engineering-intern-ai-assisted-development-sunrock-investment",
    "title": "Software Engineering Intern (AI-assisted development)",
    "company": "Sunrock Investments B.V.",
@@ -7470,7 +7586,7 @@
    "sourceName": "arbeitnow.com",
    "sourceUrl": "https://www.arbeitnow.com/jobs/companies/yoummday/intern-brand-communication-german-required-munich-442002",
    "sourceType": "aggregator",
-   "status": "active",
+   "status": "stale",
    "firstSeenAt": "2026-11-26T14:20:27+05:30",
    "lastSeenAt": "2026-11-26",
    "lastVerified": "2026-11-26"
@@ -7509,7 +7625,7 @@
    "sourceName": "arbeitnow.com",
    "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai-scientist-agentic-engineering-ai4engineering-internship-masters-or-phd-paris-284214",
    "sourceType": "aggregator",
-   "status": "active",
+   "status": "stale",
    "firstSeenAt": "2026-11-26T14:20:27+05:30",
    "lastSeenAt": "2026-11-26",
    "lastVerified": "2026-11-26"
@@ -7549,7 +7665,7 @@
    "sourceName": "arbeitnow.com",
    "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai-scientist-physics-models-internship-masters-or-phd-paris-225317",
    "sourceType": "aggregator",
-   "status": "active",
+   "status": "stale",
    "firstSeenAt": "2026-11-26T14:20:27+05:30",
    "lastSeenAt": "2026-11-26",
    "lastVerified": "2026-11-26"
@@ -7586,7 +7702,7 @@
    "sourceName": "arbeitnow.com",
    "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/malt/internship-mlops-engineer-january-2027-lyon-487082",
    "sourceType": "aggregator",
-   "status": "active",
+   "status": "stale",
    "firstSeenAt": "2026-11-26T14:20:27+05:30",
    "lastSeenAt": "2026-11-26",
    "lastVerified": "2026-11-26"
@@ -7622,7 +7738,7 @@
    "sourceName": "arbeitnow.com",
    "sourceUrl": "https://www.arbeitnow.fr/jobs/companies/malt/chief-of-staff-chro-internship-or-apprenticeship-january-2027-paris-489914",
    "sourceType": "aggregator",
-   "status": "active",
+   "status": "stale",
    "firstSeenAt": "2026-11-26T14:20:27+05:30",
    "lastSeenAt": "2026-11-26",
    "lastVerified": "2026-11-26"
@@ -8050,8 +8166,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-24T15:48:18+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "arbeitnow-working-student-intern-all-genders-electrical-test-systems-instrumenta",
@@ -9499,7 +9615,7 @@
    "sourceName": "remoteok.com",
    "sourceUrl": "https://remoteOK.com/remote-jobs/remote-global-tax-intern-ensono-1137943",
    "sourceType": "aggregator",
-   "status": "active",
+   "status": "stale",
    "firstSeenAt": "2026-11-21",
    "lastSeenAt": "2026-11-26",
    "lastVerified": "2026-11-26"
@@ -13508,8 +13624,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "national-scholarship-portal-nsp-apply-for-scholarship",
@@ -13542,8 +13658,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "national-scholarship-portal-nsp-scholarship-eligibility",
@@ -13576,8 +13692,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "ugc-ugc-fellowship-and-research-grants",
@@ -13610,8 +13726,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "icmr-national-health-research-programme",
@@ -13644,8 +13760,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "aicte-internship-portal-indian-army-internship-cyber-defence-engineering-cell",
@@ -13678,8 +13794,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "aicte-internship-portal-tulip-smart-cities-internship-ministry-of-housing-urban-affairs",
@@ -13712,8 +13828,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "aicte-internship-portal-cpwd-internship-new-central-public-works-department-mohua",
@@ -13746,8 +13862,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "aicte-internship-portal-national-highways-authority-of-india-internship-nhai-morth-highways-in",
@@ -13780,8 +13896,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "aicte-internship-portal-panchayati-raj-rural-internship-2-5-lakh-gram-panchayats-jal-jeevan",
@@ -13814,8 +13930,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "aicte-internship-portal-amrut-2-0-water-mission-internship-new-mohua-urban-water-sanitation-mi",
@@ -13848,8 +13964,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "aicte-internship-portal-c-dac-dashboard-internships-via-c-dac-nielit-ernet",
@@ -13882,8 +13998,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "aicte-internship-portal-morth-road-transport-internship-road-safety-vahan-green-mobility",
@@ -13916,8 +14032,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "aicte-internship-portal-land-ports-authority-internship-integrated-check-posts-border-trade",
@@ -13950,8 +14066,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "aicte-internship-portal-government-of-maharashtra-internship-higher-technical-education-dept-h",
@@ -13984,8 +14100,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "aicte-internship-portal-internship-report-2025-26-national-placement-state-metrics",
@@ -14021,8 +14137,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "aicte-internship-portal-selected-interns-meet-who-made-it-this-season",
@@ -14058,8 +14174,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "aicte-internship-portal-impact-reports-placement-data-state-by-state",
@@ -14095,8 +14211,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "aicte-internship-portal-amrutam-2-0-pin-well-login-login-well-management-web-admin-portal",
@@ -14132,8 +14248,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "aicte-internship-portal-aicte-super-admin-admin-national-governance-employer-kyc-desk",
@@ -14169,8 +14285,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "aicte-internship-portal-state-admin-desk-nodal-state-nodal-directorate-approvals",
@@ -14206,8 +14322,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "aicte-internship-portal-media-stories-films-photos-and-press",
@@ -14243,8 +14359,8 @@
    "sourceType": "official",
    "status": "active",
    "firstSeenAt": "2026-11-08T15:15:12+05:30",
-   "lastSeenAt": "2026-12-26",
-   "lastVerified": "2026-12-26"
+   "lastSeenAt": "2026-12-27",
+   "lastVerified": "2026-12-27"
   },
   {
    "id": "ugc-web-portal-for-fellowship-scholarship-legacy-cases",
@@ -14407,7 +14523,7 @@
    "stipendText": "Rs.10,000/- per month",
    "title": "Digital India Internship Scheme",
    "workMode": "On-site",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Engineering"
    ],
@@ -14422,7 +14538,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "",
@@ -14444,7 +14560,7 @@
    "stipendText": "",
    "title": "Digital India Internship Scheme for NIC",
    "workMode": "On-site",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "All"
    ],
@@ -14456,7 +14572,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "",
@@ -14481,7 +14597,7 @@
    "stipendText": "",
    "title": "IndiaAI Fellowship Programme (FutureSkills)",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "All"
    ],
@@ -14494,7 +14610,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "Chennai",
@@ -14518,7 +14634,7 @@
    "stipendText": "Rs 40,000 to Rs 60,000 a month",
    "title": "Post-Baccalaureate Fellowship in Data Science and AI",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Data Science / AI"
    ],
@@ -14530,7 +14646,7 @@
    "deadlineType": "recurring",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "",
@@ -14556,7 +14672,7 @@
    "stipendText": "",
    "title": "DoS/ISRO Internship & Student Project Trainee Schemes",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "All"
    ],
@@ -14568,7 +14684,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "Bengaluru",
@@ -14593,7 +14709,7 @@
    "stipendText": "",
    "title": "DRDO MTRDC Paid Internship Scheme 2026-27",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Engineering"
    ],
@@ -14605,7 +14721,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "",
@@ -14629,7 +14745,7 @@
    "stipendText": "",
    "title": "Student READY Programme (Rural Entrepreneurship Awareness Development Yojana)",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Agriculture"
    ],
@@ -14641,7 +14757,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "",
@@ -14666,7 +14782,7 @@
    "stipendText": "18000 per month (as stated in the SIS 2023-24 notification)",
    "title": "NABARD Student Internship Scheme (SIS)",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Agriculture",
     "Commerce / Management",
@@ -14680,7 +14796,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "",
@@ -14705,7 +14821,7 @@
    "stipendText": "",
    "title": "Student Internship Training Program",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "All"
    ],
@@ -14720,7 +14836,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "Jodhpur",
@@ -14745,7 +14861,7 @@
    "stipendText": "",
    "title": "Internship / Dissertation Training",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Life Sciences / Biology",
     "Biotechnology",
@@ -14760,7 +14876,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "",
@@ -14784,7 +14900,7 @@
    "stipendText": "",
    "title": "Short-Term Studentship (STS)",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Medicine and Health Sciences"
    ],
@@ -14796,7 +14912,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "New Delhi",
@@ -14822,7 +14938,7 @@
    "stipendText": "",
    "title": "Voluntary Internship Programme for Law Students",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Law"
    ],
@@ -14834,7 +14950,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "",
@@ -14856,7 +14972,7 @@
    "stipendText": "",
    "title": "IKS Institutional Internship (BGSamvahan Karyakram-6)",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "All"
    ],
@@ -14868,7 +14984,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "New Delhi",
@@ -14892,7 +15008,7 @@
    "stipendText": "₹25,000 per month",
    "title": "Graduate Media Internship Policy 2020",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Media and Communication"
    ],
@@ -14904,7 +15020,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "",
@@ -14930,7 +15046,7 @@
    "stipendText": "",
    "title": "NITI Aayog Internship Scheme",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "All"
    ],
@@ -14942,7 +15058,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "Mumbai",
@@ -14966,7 +15082,7 @@
    "stipendText": "₹45,000 per month",
    "title": "RBI Research Internship Scheme",
    "workMode": "On-site",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Commerce / Management",
     "Social Sciences and Humanities"
@@ -14979,7 +15095,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "",
@@ -15001,7 +15117,7 @@
    "stipendText": "",
    "title": "CCI Internship Programme",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Commerce / Management",
     "Social Sciences and Humanities"
@@ -15010,11 +15126,11 @@
     "All"
    ],
    "taggingConfidence": "high",
-   "deadline": "2026-12-25",
+   "deadline": "2026-12-26",
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "Bengaluru",
@@ -15039,7 +15155,7 @@
    "stipendText": "₹10,000 per month",
    "title": "Summer Research Fellowship Programme (SRFP) - Life Sciences",
    "workMode": "On-site",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Life Sciences / Biology"
    ],
@@ -15053,7 +15169,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "",
@@ -15078,7 +15194,7 @@
    "stipendText": "Rs. 10,000 per month (DBT share) plus minimum Rs. 12,300 per month (company share)",
    "title": "DBT Biotech Industrial Training Programme (BITP) 2026-27",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Biotechnology"
    ],
@@ -15093,7 +15209,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "Coimbatore",
@@ -15118,7 +15234,7 @@
    "stipendText": "",
    "title": "Student Internship / Project Work at ICFRE-IFGTB",
    "workMode": "On-site",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Forestry",
     "Life Sciences / Biology"
@@ -15132,7 +15248,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "",
@@ -15158,7 +15274,7 @@
    "stipendText": "",
    "title": "FSSAI Internship Scheme",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Data Science / AI"
    ],
@@ -15170,7 +15286,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "",
@@ -15195,7 +15311,7 @@
    "stipendText": "",
    "title": "WII Internship Programme",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Forestry"
    ],
@@ -15208,7 +15324,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "",
@@ -15230,7 +15346,7 @@
    "stipendText": "",
    "title": "NCESS Internship / Training / Dissertation Programme",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Earth Sciences / Geology"
    ],
@@ -15242,7 +15358,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "Ahmedabad",
@@ -15268,7 +15384,7 @@
    "stipendText": "",
    "title": "PRL Summer Internship Programme - Geology / Geophysics",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Earth Sciences / Geology",
     "Physics"
@@ -15281,7 +15397,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "Bengaluru",
@@ -15306,7 +15422,7 @@
    "stipendText": "₹10,000 per month",
    "title": "Summer Research Fellowship Programme (SRFP) - Chemical Sciences",
    "workMode": "On-site",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Chemistry"
    ],
@@ -15319,7 +15435,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "Ahmedabad",
@@ -15345,7 +15461,7 @@
    "stipendText": "",
    "title": "PRL Summer Internship Programme",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Physics"
    ],
@@ -15357,7 +15473,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "",
@@ -15382,7 +15498,7 @@
    "stipendText": "Honorarium of Rs. 9,000",
    "title": "Visiting Students Research Programme (VSRP) - Mathematics",
    "workMode": "On-site",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Mathematics and Statistics"
    ],
@@ -15395,7 +15511,7 @@
    "deadlineType": "fixed",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "id": "arbeitnow-talent-acquisition-intern-trawa",
@@ -15659,7 +15775,7 @@
    "stipendText": "₹10,000 / month",
    "title": "MoEFCC Internship Scheme 2026",
    "workMode": "On-site",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Environmental Science"
    ],
@@ -15671,7 +15787,7 @@
    "deadlineType": "fixed",
    "sourceType": "aggregator",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "",
@@ -15697,7 +15813,7 @@
    "stipendText": "",
    "title": "National Renewable Energy Internship (NREI) Scheme",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Environmental Science"
    ],
@@ -15709,7 +15825,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "",
@@ -15734,7 +15850,7 @@
    "stipendText": "",
    "title": "Environmental Science Internship - Soil Testing & Agronomic Analysis",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Agriculture",
     "Environmental Science"
@@ -15747,7 +15863,7 @@
    "deadlineType": "rolling",
    "sourceType": "aggregator",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "",
@@ -15772,7 +15888,7 @@
    "stipendText": "",
    "title": "Internship at WWF-India",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Environmental Science"
    ],
@@ -15784,7 +15900,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "",
@@ -15809,7 +15925,7 @@
    "stipendText": "",
    "title": "GEER Foundation Internship 2026",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Environmental Science",
     "Education"
@@ -15823,7 +15939,7 @@
    "deadlineType": "rolling",
    "sourceType": "aggregator",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "",
@@ -15848,7 +15964,7 @@
    "stipendText": "",
    "title": "Research Intern - Sustainability and Climate Change",
    "workMode": "Remote",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Environmental Science"
    ],
@@ -15860,7 +15976,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "",
@@ -15882,7 +15998,7 @@
    "stipendText": "",
    "title": "Internship - Climate Change",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Environmental Science"
    ],
@@ -15894,7 +16010,7 @@
    "deadlineType": "rolling",
    "sourceType": "aggregator",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "Jaipur",
@@ -15919,7 +16035,7 @@
    "stipendText": "",
    "title": "Environmental Impact Assessment & Environmental Engineering Internship",
    "workMode": "On-site",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Environmental Science",
     "Engineering"
@@ -15932,7 +16048,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "",
@@ -15957,7 +16073,7 @@
    "stipendText": "",
    "title": "Remote Internship: Environmental Impact Assessment & Environmental Engineering",
    "workMode": "Remote",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Environmental Science",
     "Engineering"
@@ -15970,7 +16086,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   },
   {
    "city": "Bengaluru",
@@ -15992,7 +16108,7 @@
    "stipendText": "",
    "title": "Intern - Industrial Decarbonisation Research",
    "workMode": "",
-   "lastVerified": "2026-12-26",
+   "lastVerified": "2026-12-27",
    "fields": [
     "Environmental Science"
    ],
@@ -16004,7 +16120,7 @@
    "deadlineType": "rolling",
    "sourceType": "official",
    "status": "active",
-   "lastSeenAt": "2026-12-26"
+   "lastSeenAt": "2026-12-27"
   }
  ]
 }
